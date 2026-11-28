@@ -58,3 +58,15 @@ All AI-generated photos were replaced on 2026-11-28. Only non-premium (free, non
 | demo/car/img/sedan.webp (sedans on city street) | [Adele Mavlyanova](https://unsplash.com/@adel4k) | https://unsplash.com/photos/busy-city-street-with-cars-and-a-classic-building-eMnJ9zctX-g |
 | demo/car/img/dunes.webp (SUV in desert dunes) | [Nejc Soklič](https://unsplash.com/@nejc_soklic) | https://unsplash.com/photos/white-safari-jeep-driving-on-sand-dunes-LYLfXofkf5k |
 | demo/car/img/night.webp (car in city at night) | [Paul Lichtblau](https://unsplash.com/@laup) | https://unsplash.com/photos/a-dark-car-speeds-through-a-blurry-city-at-night-pQ0_oAtnDqI |
+| salon.webp (salon hero thumb) | [Theme Photos](https://unsplash.com/@themephotos) | https://unsplash.com/photos/woman-wearing-black-top-SYXxlEP5KAA |
+| salon2.webp (salon small thumb) | [Baylee Gramling](https://unsplash.com/@bayleejadegramling) | https://unsplash.com/photos/blonde-hair-a3xr2mVjT5M |
+| dental.webp (dental hero thumb) | [Lesly Juarez](https://unsplash.com/@jblesly) | https://unsplash.com/photos/long-black-haired-woman-smiling-close-up-photography-1AhGNGKuhR0 |
+| dental2.webp (dental small thumb) | [Ales Maze](https://unsplash.com/@alesmaze) | https://unsplash.com/photos/woman-in-white-shirt-smiling-a8BoxaCPrOY |
+| cafe.webp (cafe hero thumb) | [Pete Willis](https://unsplash.com/@peetwillis) | https://unsplash.com/photos/man-making-coffee-QfTpbOey94s |
+| cafe2.webp (cafe small thumb) | [Mohamed Shaffaf](https://unsplash.com/@shaffuscanvas) | https://unsplash.com/photos/espresso-dripping-from-metal-portafilter-RZJRWMnd0DM |
+| car.webp (car rental hero thumb) | [Nejc Soklič](https://unsplash.com/@nejc_soklic) | https://unsplash.com/photos/white-jeep-driving-on-sand-dunes-SbEhnhUu0nw |
+| car2.webp (car rental small thumb) | [Ivan Kazlouskij](https://unsplash.com/@ivankazlouskij) | https://unsplash.com/photos/a-hand-holding-a-key-pJiZUJV0Mgw |
+| demo/salon/img/makeup2.webp | [Chalo Garcia](https://unsplash.com/@photosbychalo) | https://unsplash.com/photos/woman-in-white-floral-lace-tank-top-and-black-skirt-LOczKkVDRuI |
+| demo/dental/img/check2.webp | [Ozkan Guner](https://unsplash.com/@dentistozkanguner) | https://unsplash.com/photos/a-dentist-working-on-a-patient-AWqHc49SU-c |
+| demo/cafe/img/barista2.webp | [Mohamed Shaffaf](https://unsplash.com/@shaffuscanvas) | https://unsplash.com/photos/espresso-dripping-from-metal-portafilter-RZJRWMnd0DM |
+| demo/car/img/keys2.webp | [Ivan Kazlouskij](https://unsplash.com/@ivankazlouskij) | https://unsplash.com/photos/a-hand-holding-a-key-pJiZUJV0Mgw |
