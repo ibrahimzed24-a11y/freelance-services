@@ -200,43 +200,28 @@ if(n){gtag('event',n,{link_url:u});if(n!=='portfolio_click')track(n);}});
  <div class="pan on"><ul><li>تكلفة كل طبق محسوبة، وتكلفة الطبق مقابل سعره في القائمة (تكلفة الطعام في المطعم، طبقا بطبق)</li><li>أحجام الأطباق مراجعة، الطبق نفسه والحجم نفسه</li><li>أسعار الموردين مقارنة، لترى أين تدفع أكثر من اللازم</li></ul></div>
  <div class="pan"><p>معظم مال المطبخ يضيع في مبالغ صغيرة: حصة أثقل قليلا، أو سعر مورد ارتفع بهدوء، أو طبق سُعّر بالإحساس. تحصل على قائمة واضحة بالأطباق التي تربح والتي تُهدر، فترى أين تضيع تكلفة الطعام في مطعمك.</p></div>
  <div class="pan"><p><b>⁦$49⁩</b> للمراجعة. والفكرة الأولى مجانية.</p></div></div>
- <div class="demo" id="fd" role="group" aria-label="عرض تفاعلي لتكلفة الطعام"><div class="dh"><b>جرّب: أين يضيع مال هذا الطبق؟</b><small>طبق تجريبي، أرقام مخترعة بالدولار الأمريكي، وحساب حقيقي</small></div>
-  <label>السمك في الطبق <output id="fo"></output><input type="range" id="f_fish" min="60" max="300" value="220" step="10"><small id="fs">جرام، بسعر $<span id="fpk">28</span>/كجم</small></label>
-  <label>الجانبي والصلصة <output id="so"></output><input type="range" id="f_side" min="100" max="900" value="450" step="10"><small>تكلفة الطبق، بالسنت</small></label>
-  <label>سعر القائمة <output id="po"></output><input type="range" id="f_price" min="12" max="40" value="22" step="1"><small>دولار</small></label>
-  <div class="meter"><div class="mb" id="mb"></div><i style="left:28%"></i><i style="left:35%"></i></div><div class="ml"><span>28% </span><span>35%</span><span>النطاق الشائع المستهدف</span></div>
-  <p class="out" id="fout" aria-live="polite"></p>
-  <div class="acts"><button class="mini" id="a1">قلّل الحصة 10%</button><button class="mini" id="a2">سعر المورد -5%</button><button class="mini" id="a3">إعادة ضبط</button></div></div></article>
+ <div class="demo" id="fd" role="group" aria-label="Interactive food-cost demo"><div class="dh"><b>جرّب: أين يضيع مال هذا الطبق؟</b><small>طبق تجريبي، أرقام مخترعة</small></div><div class="mp tall"><span class="mp-top"></span><div class="scr2 on" id="fc-dish"><img class="phimg" src="/demo/restaurant/img/fish.webp" alt="" loading="lazy"><b class="t">سمك مشوي &middot; $22</b><div id="fc-rows"></div><p style="margin:10px 0 0;text-align:center"><button type="button" class="mini hide" id="fc-fix" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">قلّل الحصة 10%</button></p></div><div class="scr2 done" id="fc-done"><div class="okc2">&#10003;</div><b>أُصلح الطبق</b><small>حصة 200 غ &middot; يبقى لك $11.90 من الطبق</small><button type="button" class="mini" id="fc-back" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">رجوع</button></div></div><p style="margin:10px 0 0;text-align:center"><button type="button" class="mini" id="fc-check" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">افحص هذا الطبق</button></p></div></article>
 
 <article class="svc rv rev" id="s-web"><div class="txt"><span class="hand">موقع من صفحة واحدة يبدأ من ⁦$99⁩</span><h3>تصميم مواقع المطاعم والفنادق</h3>
  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">ما تحصل عليه</button><button role="tab" aria-selected="false" data-t="1">لماذا يهم</button><button role="tab" aria-selected="false" data-t="2">السعر</button></div>
  <div class="pan on"><ul><li>تصميم موقع مطعم وموقع فندق: القائمة أو الغرف وتفاصيل التواصل والحجز</li><li>سريع وواضح على كل هاتف</li><li>يُقرأ بنظرة، دون بحث</li></ul><div class="ctas samplelink"><a class="zb alt" href="/demo/restaurant/ar/">شاهد موقع مطعم تجريبيا</a><a class="zb alt" href="/demo/hotel/ar/">شاهد موقع فندق تجريبيا</a></div></div>
  <div class="pan"><p>يقرر الضيوف من هاتفهم في ثوان. موقع تكون فيه القائمة أو الغرف والعنوان وزر الحجز على بعد ضغطة يحوّل البحث إلى زيارة.</p></div>
  <div class="pan"><p>موقع من صفحة واحدة يبدأ من <b>⁦$99⁩</b>. الموقع الكامل متعدد الصفحات يُحدد سعره بعد فكرتك الأولى المجانية. اختر العناصر على الجانب لترى أي حجم يناسبك.</p></div></div>
- <div class="demo" id="wd" role="group" aria-label="عرض تفاعلي لبناء الموقع"><div class="dh"><b>جرّب: ابنِ موقعا قطعة قطعة</b><small>مطعم تجريبي، لا شيء حقيقي</small></div>
-  <div class="wrap2"><div class="chips" id="wchips"><button aria-pressed="true" data-w="menu">القائمة</button><button aria-pressed="true" data-w="hours">المواعيد</button><button aria-pressed="false" data-w="book">احجز طاولة</button><button aria-pressed="false" data-w="map">الخريطة</button><button aria-pressed="false" data-w="photos">الصور</button><button aria-pressed="false" data-w="story">قصتنا</button></div>
-  <div class="ph"><div class="phb">مطعمك</div><div class="pb2" id="wp"></div></div></div>
-  <p class="out" id="wout" aria-live="polite"></p></div></article>
+ <div class="demo" id="wd" role="group" aria-label="Interactive website builder demo"><div class="dh"><b>جرّب: شاهد صفحة تُبنى أمامك</b><small>مطعم تجريبي، لا شيء حقيقي</small></div><div class="mp tall"><span class="mp-top"></span><div class="scr2 on"><img class="phimg" src="/demo/restaurant/img/hero-800.webp" alt="" loading="lazy"><b class="t">مكان تجريبي</b><div id="wb-blocks"></div></div></div><p style="margin:10px 0 0;text-align:center"><button type="button" class="mini" id="wb-build" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">ابنِ الصفحة</button></p><p class="out" id="wout" aria-live="polite" style="text-align:center"></p></div></article>
 
 <article class="svc rv" id="s-seo"><div class="txt"><span class="hand">يبدأ من ⁦$79⁩</span><h3>تحسين البحث للمطاعم والفنادق، وإجابات الذكاء الاصطناعي</h3>
  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">ما تحصل عليه</button><button role="tab" aria-selected="false" data-t="1">لماذا يهم</button><button role="tab" aria-selected="false" data-t="2">السعر</button></div>
  <div class="pan on"><ul><li>تحسين البحث للمطاعم والفنادق: موقعك مهيأ ليقرأه جوجل وأدوات الذكاء الاصطناعي</li><li>المواعيد والعنوان والقائمة والغرف والأسعار كنص حقيقي</li><li>للفنادق، من هنا يبدأ التسويق الفندقي، ومن هنا تبدأ الحجوزات المباشرة</li></ul></div>
  <div class="pan"><p>حين يسأل ضيف جوجل أو ChatGPT عن مكان للأكل أو الإقامة، تُبنى الإجابة مما يقوله الموقع بوضوح. إذا كانت مواعيدك في صورة، فلا يستطيع أحد نقلها.</p></div>
  <div class="pan"><p>تحسين البحث للمطاعم والفنادق وإجابات الذكاء الاصطناعي يبدأ من <b>⁦$79⁩</b>. لا يمكن وعد بترتيب معين. يمكن جعل موقعك سهل العثور عليه وسهل الاقتباس منه.</p></div></div>
- <div class="demo" id="sd" role="group" aria-label="عرض تفاعلي للظهور في البحث"><div class="dh"><b>جرّب: ماذا يستطيع الضيف أن يرى عنك؟</b><small>رسم توضيحي بمكان تجريبي، وليس ترتيبا حقيقيا</small></div>
-  <div class="chips" id="schips"><button aria-pressed="false" data-s="addr">العنوان كنص</button><button aria-pressed="false" data-s="hours">مواعيد العمل كنص</button><button aria-pressed="false" data-s="menu">القائمة كنص، لا ملف PDF</button><button aria-pressed="false" data-s="book">رابط الحجز</button><button aria-pressed="false" data-s="rate">الغرف والأسعار</button></div>
-  <div class="q">الضيف يسأل: <b>"أين آكل عشاء قرب البلدة القديمة الليلة؟"</b></div>
-  <div class="ai" id="sai" aria-live="polite"></div><div class="sc"><span id="sn">0</span>/5 أشياء يستطيع الضيف أو أداة الذكاء الاصطناعي اقتباسها</div></div></article>
+ <div class="demo" id="sd" role="group" aria-label="Interactive search visibility demo"><div class="dh"><b>جرّب: ماذا يستطيع الضيف أن يرى عنك؟</b><small>مكان تجريبي، وليس ترتيبا حقيقيا</small></div><div class="mp wide"><span class="mp-top"></span><div class="ai" id="chat"><div class="q">&laquo;أين أتناول العشاء قرب البلدة القديمة الليلة؟&raquo;</div></div><p style="margin:12px 0 2px;text-align:center"><button type="button" class="mini" id="ask" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">شاهد الإجابة</button></p></div></div></article>
 
 <article class="svc rv rev" id="s-speed"><div class="txt"><span class="hand">إصلاح السرعة وإعداد التتبع يبدأ من ⁦$59⁩ لكل منهما</span><h3>سرعة الموقع وتتبع الزوار (GA4)</h3>
  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">ما تحصل عليه</button><button role="tab" aria-selected="false" data-t="1">لماذا يهم</button><button role="tab" aria-selected="false" data-t="2">السعر</button></div>
  <div class="pan on"><ul><li>تحسين سرعة الموقع: إصلاح لموقع بطيء أو معطّل على الجوال</li><li>إعداد التتبع (GA4) الذي يُظهر ما يفعله الزوار فعلا</li><li>أرقام بسيطة تقرؤها، بلا متاهة لوحات</li></ul></div>
  <div class="pan"><p>كثير من الضيوف يغادرون صفحة تفتح ببطء على الهاتف. الصور الثقيلة وقوائم PDF هي السبب المعتاد، وإصلاحها ممكن.</p></div>
  <div class="pan"><p>إصلاح السرعة يبدأ من <b>⁦$59⁩</b>. إعداد التتبع (GA4) يبدأ من <b>⁦$59⁩</b>.</p></div></div>
- <div class="demo" id="pd" role="group" aria-label="عرض تفاعلي لسرعة الصفحة"><div class="chips sw" id="sw"><button aria-pressed="true" data-m="speed">السرعة</button><button aria-pressed="false" data-m="track">التتبع</button></div><div id="trk" hidden><div class="dh"><b>جرّب: ماذا يفعل الزوار</b><small>أرقام تجريبية لمطعم خيالي. اضغط على خطوة.</small></div><div class="fun" id="fun"></div><p class="out" id="tout">اضغط على خطوة لترى ما تخبرك به.</p></div><div id="spd"><div class="dh"><b>جرّب: سباق بين صفحتين على الهاتف</b><small>تقدير من حجم الصفحة وسرعة الاتصال</small></div>
-  <div class="chips" id="pchips"><button aria-pressed="false" data-c="0.8">إشارة ضعيفة، 0.8 ميغابت/ث</button><button aria-pressed="true" data-c="1.6">4G متوسط، 1.6 ميغابت/ث</button><button aria-pressed="false" data-c="8">4G جيد، 8 ميغابت/ث</button></div>
-  <div class="race"><div><span>صفحة ثقيلة، 4 ميغابايت (صور كبيرة وقائمة PDF)</span><div class="lane"><div class="bar r" id="rb1"></div></div><b id="rt1"></b></div><div><span>صفحة أُعيد بناؤها، 250 كيلوبايت</span><div class="lane"><div class="bar g" id="rb2"></div></div><b id="rt2"></b></div></div>
-  <div class="acts"><button class="mini" id="go">ابدأ السباق</button></div><p class="out" id="pout"></p><small class="fine">السرعات المفترضة مكتوبة على الأزرار. تقدير: زمن التحميل نحو 0.4 ثانية من رحلات الاتصال، مضافا إليه الحجم مقسوما على السرعة. الصفحات الحقيقية تتفاوت.</small></div></div></article>
+ <div class="demo" id="pd" role="group" aria-label="عرض تفاعلي لسرعة الصفحة"><div class="chips sw" id="sw"><button aria-pressed="true" data-m="speed">السرعة</button><button aria-pressed="false" data-m="track">التتبع</button></div><div id="trk" hidden><div class="dh"><b>جرّب: ماذا يفعل الزوار</b><small>أرقام تجريبية لمطعم خيالي. اضغط على خطوة.</small></div><div class="fun" id="fun"></div><p class="out" id="tout">اضغط على خطوة لترى ما تخبرك به.</p></div><div id="spd"><div class="dh"><b>جرّب: سباق بين صفحتين على الهاتف</b><small>نفس الصور، لكن إحداهما مبنية بخفة</small></div><p style="margin:10px 0 14px;text-align:center"><button type="button" class="mini" id="race" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">افتح الصفحتين</button></p><div class="vs"><figure class="mp"><span class="mp-top"></span><div class="pg" id="pgf"><div class="pgrid"><img src="/demo/restaurant/img/mezze.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/lamb.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/dessert.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/fish.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/hero.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/room.webp" alt="" loading="lazy"></div><b class="t">مكان تجريبي</b><i class="ln"></i><i class="ln s"></i><span class="pillb">احجز</span></div><b class="bdg ok" id="fb">&#10003;</b><figcaption>سريع</figcaption></figure><figure class="mp"><span class="mp-top"></span><div class="pg slow" id="pgs"><div class="pgrid"><img src="/demo/restaurant/img/mezze.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/lamb.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/dessert.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/fish.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/hero.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/room.webp" alt="" loading="lazy"></div><b class="t">مكان تجريبي</b><i class="ln"></i><i class="ln s"></i><span class="pillb">احجز</span></div><div class="spin" id="sp"></div><b class="bdg bye" id="sb">&#128694;</b><figcaption>بطيء</figcaption></figure></div><div class="out" id="rout" aria-live="polite"></div></div></div></article>
 </section>
 <div class="meas" id="meas" hidden style="max-width:1240px;margin:20px auto;padding:20px 5vw 0">هذه الصفحة، قيست في متصفحك الآن: <span>تحمّلت خلال <b id="m1">-</b></span><span>وزن الصفحة <b id="m2">-</b></span></div>
 <section id="proof" style="max-width:1100px"><span class="kick">ما يُراجَع</span><h2>كيف تبدو المراجعة المصغّرة</h2><p class="sub">نموذج من موقع مطعم حقيقي (الاسم محجوب). اضغط على نتيجة لترى تفاصيلها.</p>
@@ -283,35 +268,35 @@ addEventListener('load',function(){setTimeout(function(){var n=performance.getEn
 (function(){
 document.querySelectorAll('.svc').forEach(function(a){var tabs=a.querySelectorAll('[role=tab]'),pans=a.querySelectorAll('.pan');tabs.forEach(function(t,i){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t)});pans.forEach(function(p,j){p.classList.toggle('on',i===j)})})})});
 var $=function(i){return document.getElementById(i)};
-/* food cost */
-var fish=$('f_fish'),side=$('f_side'),price=$('f_price'),ppk=28,base=28;
-function food(){var g=+fish.value,s=+side.value/100,p=+price.value,cost=g/1000*ppk+s,pct=cost/p*100;
-$('fo').textContent=g+' جم';$('so').textContent='$'+s.toFixed(2);$('po').textContent='$'+p;$('fpk').textContent=ppk.toFixed(2).replace(/\.00$/,'');
-var m=$('mb');m.style.width=Math.min(100,pct)+'%';var bad=pct>35,ok=pct<=35;m.style.background=pct>35?'#C9452A':pct>28?'#EDB22E':'#8A9A3B';
-var o=$('fout');o.className='out '+(bad?'bad':'ok');var keep=p-cost;
-o.innerHTML='تكلفة الطبق <b>$'+cost.toFixed(2)+'</b>، وتكلفة الطعام <b>'+pct.toFixed(0)+'%</b>، ويبقى لك <b>$'+keep.toFixed(2)+'</b> في كل طبق. '+(bad?'هذا الطبق يُهدر المال. قلّل الحصة أو فاوض المورد أو أعد التسعير.':pct>28?'ضمن النطاق الشائع، قرب أعلاه.':'سليم لهذا الطبق.')}
-[fish,side,price].forEach(function(e){e.addEventListener('input',food)});
-$('a1').onclick=function(){fish.value=Math.max(60,Math.round(fish.value*.9/10)*10);food()};$('a2').onclick=function(){ppk=ppk*.95;food()};$('a3').onclick=function(){fish.value=220;side.value=450;price.value=22;ppk=28;food()};food();
-/* web */
-var parts={menu:['<b>القائمة</b>سمك مشوي $24 · لحم ضأن $28','blk'],hours:['<b>مفتوح اليوم</b>من 12:00 إلى 23:00','blk'],book:['احجز طاولة','blk bk'],map:['','blk mp'],photos:['','blk pt'],story:['<b>قصتنا</b>فقرة قصيرة وصادقة عن المكان.','blk']};
-var order=['menu','hours','book','map','photos','story'];
-function web(){var on=[];document.querySelectorAll('#wchips button').forEach(function(b){if(b.getAttribute('aria-pressed')==='true')on.push(b.dataset.w)});
-var h='';order.forEach(function(k){if(on.indexOf(k)>-1)h+='<div class="'+parts[k][1]+'">'+parts[k][0]+'</div>'});$('wp').innerHTML=h;
-var n=on.length;$('wout').innerHTML='عدد العناصر في الصفحة: '+n+'. '+(n<=3?'هذا يناسب <b>موقع صفحة واحدة يبدأ من $99</b>.':'هذا أقرب إلى <b>موقع كامل متعدد الصفحات</b>. يُحدد سعره بعد فكرتك الأولى المجانية.')}
-document.querySelectorAll('#wchips button').forEach(function(b){b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');web()}});web();
-/* seo */
-var L={addr:'يقع في <b>12 شارع النموذج</b> في البلدة القديمة.',hours:'مفتوح <b>اليوم حتى 23:00</b>.',menu:'تشمل الأطباق <b>سمك اليوم المشوي ولحم الضأن المطهو ببطء</b>.',book:'يمكنك <b>حجز طاولة عبر الإنترنت</b> بضغطة واحدة.',rate:'الغرف مدرجة مع <b>سعر الليلة</b>.'};
-function seo(){var h='',n=0;['addr','hours','menu','book','rate'].forEach(function(k){var b=document.querySelector('#schips [data-s='+k+']');if(b.getAttribute('aria-pressed')==='true'){h+='<div class="ln">'+L[k]+'</div>';n++}});
-$('sai').innerHTML=n?'<div class="ln"><b>مكان تجريبي</b> يبدو خيارا مناسبا.</div>'+h:'<div class="no">لا شيء مقروء يمكن اقتباسه. تذهب الإجابة إلى مكان يقول ذلك بوضوح.</div>';$('sn').textContent=n}
-document.querySelectorAll('#schips button').forEach(function(b){b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');seo()}});seo();
-/* speed */
-var mbps=1.6,raf;function t(mb,kb){return .4+(kb*8/1024)/mb}
-function speedLabels(){var a=t(mbps,4096),b=t(mbps,250);$('rt1').textContent=a.toFixed(1)+' ث';$('rt2').textContent=b.toFixed(1)+' ث';$('rb1').style.width='0';$('rb2').style.width='0';$('pout').innerHTML='الصفحة المُعاد بناؤها جاهزة أسرع بنحو <b>'+(a/b).toFixed(0)+' مرات</b> على هذا الاتصال.'}
-document.querySelectorAll('#pchips button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#pchips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});mbps=+b.dataset.c;speedLabels()}});
-$('go').onclick=function(){cancelAnimationFrame(raf);var a=t(mbps,4096),b=t(mbps,250),max=a,st=null,k=Math.max(.35,Math.min(1,6/a));
-function step(ts){if(!st)st=ts;var e=(ts-st)/1000/ (1/k) ;var s=e;var p1=Math.min(1,s/a),p2=Math.min(1,s/b);$('rb1').style.width=p1*100+'%';$('rb2').style.width=p2*100+'%';if(p1<1)raf=requestAnimationFrame(step)}raf=requestAnimationFrame(step)};
-speedLabels();
 })();
+/* food cost */
+(function(){var check=document.getElementById('fc-check');if(!check)return;
+var rows=document.getElementById('fc-rows'),fix=document.getElementById('fc-fix'),dish=document.getElementById('fc-dish'),done=document.getElementById('fc-done');
+var R=[["\u0633\u0645\u0643 220 \u063a", "$6.16", 0],["\u0625\u0636\u0627\u0641\u0627\u062a \u0648\u0635\u0644\u0635\u0629", "$4.50", 0],["\u062a\u0643\u0644\u0641\u0629 \u0627\u0644\u0637\u0639\u0627\u0645", "48%", 1]],busy=false;
+check.addEventListener('click',function(){if(busy)return;busy=true;check.classList.add('hide');rows.innerHTML='';
+R.forEach(function(r,i){setTimeout(function(){var d=document.createElement('div');d.className='prow'+(r[2]?' leak':'');d.innerHTML='<span>'+r[0]+(r[2]?'<i class="leakt">هدر</i>':'')+'</span><b>'+r[1]+'</b>';rows.appendChild(d);requestAnimationFrame(function(){d.classList.add('in')});if(i==R.length-1)fix.classList.remove('hide')},450*i)})});
+fix.addEventListener('click',function(){dish.classList.remove('on');done.classList.add('on')});
+document.getElementById('fc-back').addEventListener('click',function(){done.classList.remove('on');dish.classList.add('on');rows.innerHTML='';fix.classList.add('hide');check.classList.remove('hide');busy=false})})();
+/* web */
+(function(){var b=document.getElementById('wb-build');if(!b)return;
+var box=document.getElementById('wb-blocks'),out=document.getElementById('wout'),busy=false;
+var B=[["<b>القائمة</b><span>سمك مشوي $24 &middot; ضأن $28</span>", ""],["<b>مفتوح اليوم</b><span>12:00 إلى 23:00</span>", ""],["احجز طاولة", "pill2"],["<img src=\"/demo/restaurant/img/mezze.webp\" alt=\"\" loading=\"lazy\"><img src=\"/demo/restaurant/img/lamb.webp\" alt=\"\" loading=\"lazy\"><img src=\"/demo/restaurant/img/dessert.webp\" alt=\"\" loading=\"lazy\">", "imgs3"],["<b>اعثر علينا</b><span>شارع تجريبي 12، البلدة القديمة</span>", ""]];
+b.addEventListener('click',function(){if(busy)return;busy=true;box.innerHTML='';out.textContent='';
+B.forEach(function(r,i){setTimeout(function(){var d=document.createElement('div');d.className='blk2'+(r[1]?' '+r[1]:'');d.innerHTML=r[0];box.appendChild(d);requestAnimationFrame(function(){d.classList.add('in')});
+if(i==B.length-1){out.textContent="٥ قطع. يناسب موقعا من صفحة واحدة ابتداءً من $99.";busy=false}},600*i)})})})();
+/* seo */
+(function(){var chat=document.getElementById('chat'),b=document.getElementById('ask');if(!b)return;
+b.addEventListener('click',function(){if(chat.dataset.done)return;chat.dataset.done='1';
+var a=document.createElement('div');a.className='acard';a.innerHTML="<img class=\"ath\" src=\"/demo/restaurant/img/room.webp\" alt=\"\"><div><b>مكان تجريبي</b><span class=\"meta\">عشاء حتى 23:00 &middot; البلدة القديمة</span><span class=\"pill\">احجز طاولة</span></div>";chat.appendChild(a)})})();
+/* speed */
+(function(){var run=false,b=document.getElementById('race');if(!b)return;
+function g(i){return document.getElementById(i)}
+b.addEventListener('click',function(){if(run)return;run=true;
+var f=g('pgf'),s=g('pgs'),fb=g('fb'),sb=g('sb'),sp=g('sp'),out=g('rout');
+[f,s].forEach(function(el){el.classList.remove('play')});fb.classList.remove('pop');sb.classList.remove('pop');out.textContent='';void f.offsetWidth;
+f.classList.add('play');s.classList.add('play');sp.classList.add('on');
+setTimeout(function(){fb.classList.add('pop');out.textContent="السريعة: فتحت. الضيف بقي."},1000);
+setTimeout(function(){sp.classList.remove('on');sb.classList.add('pop')},4500);setTimeout(function(){out.textContent="البطيئة: ما زالت تحمّل. الضيف غادر.";run=false},6800)})})();
 
 (function(){var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 function tabs(box,btn,pan,cb){$(btn,box).forEach(function(b,i){b.addEventListener('click',function(){$(btn,box).forEach(function(x){x.setAttribute('aria-selected',x===b)});$(pan,box).forEach(function(p,j){p.classList.toggle('on',i===j)});cb&&cb(i)})})}

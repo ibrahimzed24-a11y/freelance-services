@@ -193,43 +193,28 @@ if(n){gtag('event',n,{link_url:u});if(n!=='portfolio_click')track(n);}});
  <div class="pan on"><ul><li>Every dish costed, plate cost against menu price (restaurant food cost, dish by dish)</li><li>Portion sizes checked, same plate, same size</li><li>Supplier prices compared, so you see where you overpay</li></ul></div>
  <div class="pan"><p>Most of a kitchen's money leaks in small amounts: a heavier portion, a supplier price that crept up, a dish priced by feel. You get a clear list of which dishes earn and which leak, so you see where your restaurant food cost leaks.</p></div>
  <div class="pan"><p><b>$49</b> for the review. The first concept is free.</p></div></div>
- <div class="demo" id="fd" role="group" aria-label="Interactive food-cost demo"><div class="dh"><b>Try it: where does this plate leak?</b><small>Sample dish, made-up numbers in US dollars, real arithmetic</small></div>
-  <label>Fish on the plate <output id="fo"></output><input type="range" id="f_fish" min="60" max="300" value="220" step="10"><small id="fs">grams, at $<span id="fpk">28</span>/kg</small></label>
-  <label>Sides and sauce <output id="so"></output><input type="range" id="f_side" min="100" max="900" value="450" step="10"><small>cost per plate, in cents</small></label>
-  <label>Menu price <output id="po"></output><input type="range" id="f_price" min="12" max="40" value="22" step="1"><small>dollars</small></label>
-  <div class="meter"><div class="mb" id="mb"></div><i style="left:28%"></i><i style="left:35%"></i></div><div class="ml"><span>28% </span><span>35%</span><span>common target range</span></div>
-  <p class="out" id="fout" aria-live="polite"></p>
-  <div class="acts"><button class="mini" id="a1">Trim portion 10%</button><button class="mini" id="a2">Supplier price -5%</button><button class="mini" id="a3">Reset</button></div></div></article>
+ <div class="demo" id="fd" role="group" aria-label="Interactive food-cost demo"><div class="dh"><b>Try it: where does this plate leak?</b><small>Sample dish, made-up numbers</small></div><div class="mp tall"><span class="mp-top"></span><div class="scr2 on" id="fc-dish"><img class="phimg" src="/demo/restaurant/img/fish.webp" alt="" loading="lazy"><b class="t">Grilled catch &middot; $22</b><div id="fc-rows"></div><p style="margin:10px 0 0;text-align:center"><button type="button" class="mini hide" id="fc-fix" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">Trim portion 10%</button></p></div><div class="scr2 done" id="fc-done"><div class="okc2">&#10003;</div><b>Plate fixed</b><small>Portion 200 g &middot; you keep $11.90 a plate</small><button type="button" class="mini" id="fc-back" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">Back</button></div></div><p style="margin:10px 0 0;text-align:center"><button type="button" class="mini" id="fc-check" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">Check this plate</button></p></div></article>
 
 <article class="svc rv rev" id="s-web"><div class="txt"><span class="hand">one-page site from $99</span><h3>Restaurant and hotel website design</h3>
  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">What you get</button><button role="tab" aria-selected="false" data-t="1">Why it matters</button><button role="tab" aria-selected="false" data-t="2">Price</button></div>
  <div class="pan on"><ul><li>Restaurant website design and hotel website design: menu or rooms, contact and booking details</li><li>Fast and clear on every phone</li><li>Built so you can read it in a glance, no hunting</li></ul><div class="ctas samplelink"><a class="zb alt" href="/demo/restaurant/">See a sample restaurant site</a><a class="zb alt" href="/demo/hotel/">See a sample hotel site</a></div></div>
  <div class="pan"><p>Guests decide on their phone, in seconds. A site where the menu or the rooms, the address and the booking button are one tap away turns a search into a visit.</p></div>
  <div class="pan"><p>A one-page site from <b>$99</b>. A full multi-page site is priced after your free first concept. Pick the pieces on the right to see which size fits.</p></div></div>
- <div class="demo" id="wd" role="group" aria-label="Interactive website builder demo"><div class="dh"><b>Try it: build a site, piece by piece</b><small>Sample restaurant, nothing real</small></div>
-  <div class="wrap2"><div class="chips" id="wchips"><button aria-pressed="true" data-w="menu">Menu</button><button aria-pressed="true" data-w="hours">Hours</button><button aria-pressed="false" data-w="book">Book a table</button><button aria-pressed="false" data-w="map">Map</button><button aria-pressed="false" data-w="photos">Photos</button><button aria-pressed="false" data-w="story">Our story</button></div>
-  <div class="ph"><div class="phb">Your Restaurant</div><div class="pb2" id="wp"></div></div></div>
-  <p class="out" id="wout" aria-live="polite"></p></div></article>
+ <div class="demo" id="wd" role="group" aria-label="Interactive website builder demo"><div class="dh"><b>Try it: watch a page build itself</b><small>Sample restaurant, nothing real</small></div><div class="mp tall"><span class="mp-top"></span><div class="scr2 on"><img class="phimg" src="/demo/restaurant/img/hero-800.webp" alt="" loading="lazy"><b class="t">Sample Place</b><div id="wb-blocks"></div></div></div><p style="margin:10px 0 0;text-align:center"><button type="button" class="mini" id="wb-build" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">Build the page</button></p><p class="out" id="wout" aria-live="polite" style="text-align:center"></p></div></article>
 
 <article class="svc rv" id="s-seo"><div class="txt"><span class="hand">from $79</span><h3>Restaurant and hotel SEO, and AI answers</h3>
  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">What you get</button><button role="tab" aria-selected="false" data-t="1">Why it matters</button><button role="tab" aria-selected="false" data-t="2">Price</button></div>
  <div class="pan on"><ul><li>Restaurant SEO and hotel SEO: your site set up so Google and AI tools can read it</li><li>Clear hours, address, menu, rooms and rates as real text</li><li>For hotels, this is where hotel marketing starts, and where direct bookings begin</li></ul></div>
  <div class="pan"><p>When a guest asks Google or ChatGPT for a place to eat or stay, the answer is built from what a site says plainly. If your hours are in an image, nobody can quote them.</p></div>
  <div class="pan"><p>Restaurant and hotel SEO and AI answers from <b>$79</b>. Rankings cannot be promised. The site can be made easy to find and to quote.</p></div></div>
- <div class="demo" id="sd" role="group" aria-label="Interactive search visibility demo"><div class="dh"><b>Try it: what can a guest see about you?</b><small>Illustration with a sample place, not a ranking</small></div>
-  <div class="chips" id="schips"><button aria-pressed="false" data-s="addr">Address as text</button><button aria-pressed="false" data-s="hours">Opening hours as text</button><button aria-pressed="false" data-s="menu">Menu as text, not a PDF</button><button aria-pressed="false" data-s="book">Booking link</button><button aria-pressed="false" data-s="rate">Rooms and rates</button></div>
-  <div class="q">Guest asks: <b>"where can I eat dinner near the old town tonight?"</b></div>
-  <div class="ai" id="sai" aria-live="polite"></div><div class="sc"><span id="sn">0</span>/5 things a guest or an AI tool can quote</div></div></article>
+ <div class="demo" id="sd" role="group" aria-label="Interactive search visibility demo"><div class="dh"><b>Try it: what can a guest see about you?</b><small>A sample place, not a ranking</small></div><div class="mp wide"><span class="mp-top"></span><div class="ai" id="chat"><div class="q">&ldquo;Where can I eat dinner near the old town tonight?&rdquo;</div></div><p style="margin:12px 0 2px;text-align:center"><button type="button" class="mini" id="ask" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">See the answer</button></p></div></div></article>
 
 <article class="svc rv rev" id="s-speed"><div class="txt"><span class="hand">speed fixes and tracking setup from $59 each</span><h3>Website speed and visitor tracking (GA4)</h3>
  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">What you get</button><button role="tab" aria-selected="false" data-t="1">Why it matters</button><button role="tab" aria-selected="false" data-t="2">Price</button></div>
  <div class="pan on"><ul><li>Website speed optimization: a fix for a slow or broken mobile site</li><li>Tracking setup (GA4) that shows what visitors actually do</li><li>Simple numbers you can read, no dashboard maze</li></ul></div>
  <div class="pan"><p>Many guests leave a page that is slow to load on a phone. Heavy images and PDF menus are the usual cause, and they are fixable.</p></div>
  <div class="pan"><p>Speed fixes from <b>$59</b>. Tracking setup (GA4) from <b>$59</b>.</p></div></div>
- <div class="demo" id="pd" role="group" aria-label="Interactive page speed demo"><div class="chips sw" id="sw"><button aria-pressed="true" data-m="speed">Speed</button><button aria-pressed="false" data-m="track">Tracking</button></div><div id="trk" hidden><div class="dh"><b>Try it: what visitors do</b><small>Sample numbers for an imaginary restaurant. Tap a step.</small></div><div class="fun" id="fun"></div><p class="out" id="tout">Tap a step to see what it tells you.</p></div><div id="spd"><div class="dh"><b>Try it: race two pages on a phone</b><small>Estimate from page size and connection speed</small></div>
-  <div class="chips" id="pchips"><button aria-pressed="false" data-c="0.8">Weak signal, 0.8 Mbps</button><button aria-pressed="true" data-c="1.6">Average 4G, 1.6 Mbps</button><button aria-pressed="false" data-c="8">Good 4G, 8 Mbps</button></div>
-  <div class="race"><div><span>Heavy page, 4 MB (large photos, PDF menu)</span><div class="lane"><div class="bar r" id="rb1"></div></div><b id="rt1"></b></div><div><span>Rebuilt page, 250 KB</span><div class="lane"><div class="bar g" id="rb2"></div></div><b id="rt2"></b></div></div>
-  <div class="acts"><button class="mini" id="go">Start the race</button></div><p class="out" id="pout"></p><small class="fine">Assumed speeds shown on the buttons. Estimate: load time is about 0.4 s of round trips plus size divided by speed. Real pages vary.</small></div></div></article>
+ <div class="demo" id="pd" role="group" aria-label="Interactive page speed demo"><div class="chips sw" id="sw"><button aria-pressed="true" data-m="speed">Speed</button><button aria-pressed="false" data-m="track">Tracking</button></div><div id="trk" hidden><div class="dh"><b>Try it: what visitors do</b><small>Sample numbers for an imaginary restaurant. Tap a step.</small></div><div class="fun" id="fun"></div><p class="out" id="tout">Tap a step to see what it tells you.</p></div><div id="spd"><div class="dh"><b>Try it: race two pages on a phone</b><small>Same photos, one page built light</small></div><p style="margin:10px 0 14px;text-align:center"><button type="button" class="mini" id="race" style="border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;font:inherit;font-weight:600;cursor:pointer;background:transparent">Open both pages</button></p><div class="vs"><figure class="mp"><span class="mp-top"></span><div class="pg" id="pgf"><div class="pgrid"><img src="/demo/restaurant/img/mezze.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/lamb.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/dessert.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/fish.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/hero.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/room.webp" alt="" loading="lazy"></div><b class="t">Sample Place</b><i class="ln"></i><i class="ln s"></i><span class="pillb">Book</span></div><b class="bdg ok" id="fb">&#10003;</b><figcaption>Fast</figcaption></figure><figure class="mp"><span class="mp-top"></span><div class="pg slow" id="pgs"><div class="pgrid"><img src="/demo/restaurant/img/mezze.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/lamb.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/dessert.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/fish.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/hero.webp" alt="" loading="lazy"><img src="/demo/restaurant/img/room.webp" alt="" loading="lazy"></div><b class="t">Sample Place</b><i class="ln"></i><i class="ln s"></i><span class="pillb">Book</span></div><div class="spin" id="sp"></div><b class="bdg bye" id="sb">&#128694;</b><figcaption>Slow</figcaption></figure></div><div class="out" id="rout" aria-live="polite"></div></div></div></article>
 </section>
 <div class="meas" id="meas" hidden style="max-width:1240px;margin:20px auto;padding:20px 5vw 0">This page, measured in your browser just now: <span>loaded in <b id="m1">-</b></span><span>page weight <b id="m2">-</b></span></div>
 <section id="proof" style="max-width:1100px"><span class="kick">what I look at</span><h2>What a mini-audit looks like</h2><p class="sub">A sample from a real restaurant website (name kept private). Tap a finding to see it.</p>
@@ -276,35 +261,35 @@ addEventListener('load',function(){setTimeout(function(){var n=performance.getEn
 (function(){
 document.querySelectorAll('.svc').forEach(function(a){var tabs=a.querySelectorAll('[role=tab]'),pans=a.querySelectorAll('.pan');tabs.forEach(function(t,i){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t)});pans.forEach(function(p,j){p.classList.toggle('on',i===j)})})})});
 var $=function(i){return document.getElementById(i)};
-/* food cost */
-var fish=$('f_fish'),side=$('f_side'),price=$('f_price'),ppk=28,base=28;
-function food(){var g=+fish.value,s=+side.value/100,p=+price.value,cost=g/1000*ppk+s,pct=cost/p*100;
-$('fo').textContent=g+' g';$('so').textContent='$'+s.toFixed(2);$('po').textContent='$'+p;$('fpk').textContent=ppk.toFixed(2).replace(/\.00$/,'');
-var m=$('mb');m.style.width=Math.min(100,pct)+'%';var bad=pct>35,ok=pct<=35;m.style.background=pct>35?'#C9452A':pct>28?'#EDB22E':'#8A9A3B';
-var o=$('fout');o.className='out '+(bad?'bad':'ok');var keep=p-cost;
-o.innerHTML='Plate cost <b>$'+cost.toFixed(2)+'</b>, food cost <b>'+pct.toFixed(0)+'%</b>, you keep <b>$'+keep.toFixed(2)+'</b> per plate. '+(bad?'This plate leaks. Trim the portion, renegotiate the supplier, or reprice.':pct>28?'Inside the common range, near the top.':'Healthy for this dish.')}
-[fish,side,price].forEach(function(e){e.addEventListener('input',food)});
-$('a1').onclick=function(){fish.value=Math.max(60,Math.round(fish.value*.9/10)*10);food()};$('a2').onclick=function(){ppk=ppk*.95;food()};$('a3').onclick=function(){fish.value=220;side.value=450;price.value=22;ppk=28;food()};food();
-/* web */
-var parts={menu:['<b>Menu</b>Grilled catch $24 · Lamb $28','blk'],hours:['<b>Open today</b>12:00 to 23:00','blk'],book:['Book a table','blk bk'],map:['','blk mp'],photos:['','blk pt'],story:['<b>Our story</b>A short, honest paragraph about the place.','blk']};
-var order=['menu','hours','book','map','photos','story'];
-function web(){var on=[];document.querySelectorAll('#wchips button').forEach(function(b){if(b.getAttribute('aria-pressed')==='true')on.push(b.dataset.w)});
-var h='';order.forEach(function(k){if(on.indexOf(k)>-1)h+='<div class="'+parts[k][1]+'">'+parts[k][0]+'</div>'});$('wp').innerHTML=h;
-var n=on.length;$('wout').innerHTML=n+' piece'+(n==1?'':'s')+' on the page. '+(n<=3?'That fits a <b>one-page site from $99</b>.':'That is closer to a <b>full multi-page site</b>. It is priced after your free first concept.')}
-document.querySelectorAll('#wchips button').forEach(function(b){b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');web()}});web();
-/* seo */
-var L={addr:'It is at <b>12 Sample Street</b>, in the old town.',hours:'Open <b>today until 23:00</b>.',menu:'Dishes include <b>grilled catch of the day and slow-cooked lamb</b>.',book:'You can <b>book a table online</b> in one tap.',rate:'Rooms are listed with <b>rates per night</b>.'};
-function seo(){var h='',n=0;['addr','hours','menu','book','rate'].forEach(function(k){var b=document.querySelector('#schips [data-s='+k+']');if(b.getAttribute('aria-pressed')==='true'){h+='<div class="ln">'+L[k]+'</div>';n++}});
-$('sai').innerHTML=n?'<div class="ln"><b>Sample Place</b> looks like a good fit.</div>'+h:'<div class="no">Nothing readable to quote. The answer goes to a place that says it plainly.</div>';$('sn').textContent=n}
-document.querySelectorAll('#schips button').forEach(function(b){b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');seo()}});seo();
-/* speed */
-var mbps=1.6,raf;function t(mb,kb){return .4+(kb*8/1024)/mb}
-function speedLabels(){var a=t(mbps,4096),b=t(mbps,250);$('rt1').textContent=a.toFixed(1)+' s';$('rt2').textContent=b.toFixed(1)+' s';$('rb1').style.width='0';$('rb2').style.width='0';$('pout').innerHTML='The rebuilt page is ready about <b>'+(a/b).toFixed(0)+' times sooner</b> on this connection.'}
-document.querySelectorAll('#pchips button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#pchips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});mbps=+b.dataset.c;speedLabels()}});
-$('go').onclick=function(){cancelAnimationFrame(raf);var a=t(mbps,4096),b=t(mbps,250),max=a,st=null,k=Math.max(.35,Math.min(1,6/a));
-function step(ts){if(!st)st=ts;var e=(ts-st)/1000/ (1/k) ;var s=e;var p1=Math.min(1,s/a),p2=Math.min(1,s/b);$('rb1').style.width=p1*100+'%';$('rb2').style.width=p2*100+'%';if(p1<1)raf=requestAnimationFrame(step)}raf=requestAnimationFrame(step)};
-speedLabels();
 })();
+/* food cost */
+(function(){var check=document.getElementById('fc-check');if(!check)return;
+var rows=document.getElementById('fc-rows'),fix=document.getElementById('fc-fix'),dish=document.getElementById('fc-dish'),done=document.getElementById('fc-done');
+var R=[["Fish 220 g", "$6.16", 0],["Sides and sauce", "$4.50", 0],["Food cost", "48%", 1]],busy=false;
+check.addEventListener('click',function(){if(busy)return;busy=true;check.classList.add('hide');rows.innerHTML='';
+R.forEach(function(r,i){setTimeout(function(){var d=document.createElement('div');d.className='prow'+(r[2]?' leak':'');d.innerHTML='<span>'+r[0]+(r[2]?'<i class="leakt">leak</i>':'')+'</span><b>'+r[1]+'</b>';rows.appendChild(d);requestAnimationFrame(function(){d.classList.add('in')});if(i==R.length-1)fix.classList.remove('hide')},450*i)})});
+fix.addEventListener('click',function(){dish.classList.remove('on');done.classList.add('on')});
+document.getElementById('fc-back').addEventListener('click',function(){done.classList.remove('on');dish.classList.add('on');rows.innerHTML='';fix.classList.add('hide');check.classList.remove('hide');busy=false})})();
+/* web */
+(function(){var b=document.getElementById('wb-build');if(!b)return;
+var box=document.getElementById('wb-blocks'),out=document.getElementById('wout'),busy=false;
+var B=[["<b>Menu</b><span>Grilled catch $24 &middot; Lamb $28</span>", ""],["<b>Open today</b><span>12:00 to 23:00</span>", ""],["Book a table", "pill2"],["<img src=\"/demo/restaurant/img/mezze.webp\" alt=\"\" loading=\"lazy\"><img src=\"/demo/restaurant/img/lamb.webp\" alt=\"\" loading=\"lazy\"><img src=\"/demo/restaurant/img/dessert.webp\" alt=\"\" loading=\"lazy\">", "imgs3"],["<b>Find us</b><span>12 Sample Street, old town</span>", ""]];
+b.addEventListener('click',function(){if(busy)return;busy=true;box.innerHTML='';out.textContent='';
+B.forEach(function(r,i){setTimeout(function(){var d=document.createElement('div');d.className='blk2'+(r[1]?' '+r[1]:'');d.innerHTML=r[0];box.appendChild(d);requestAnimationFrame(function(){d.classList.add('in')});
+if(i==B.length-1){out.textContent="5 pieces. That fits a one-page site from $99.";busy=false}},600*i)})})})();
+/* seo */
+(function(){var chat=document.getElementById('chat'),b=document.getElementById('ask');if(!b)return;
+b.addEventListener('click',function(){if(chat.dataset.done)return;chat.dataset.done='1';
+var a=document.createElement('div');a.className='acard';a.innerHTML="<img class=\"ath\" src=\"/demo/restaurant/img/room.webp\" alt=\"\"><div><b>Sample Place</b><span class=\"meta\">Dinner until 23:00 &middot; Old town</span><span class=\"pill\">Book a table</span></div>";chat.appendChild(a)})})();
+/* speed */
+(function(){var run=false,b=document.getElementById('race');if(!b)return;
+function g(i){return document.getElementById(i)}
+b.addEventListener('click',function(){if(run)return;run=true;
+var f=g('pgf'),s=g('pgs'),fb=g('fb'),sb=g('sb'),sp=g('sp'),out=g('rout');
+[f,s].forEach(function(el){el.classList.remove('play')});fb.classList.remove('pop');sb.classList.remove('pop');out.textContent='';void f.offsetWidth;
+f.classList.add('play');s.classList.add('play');sp.classList.add('on');
+setTimeout(function(){fb.classList.add('pop');out.textContent="Fast: open. The guest stays."},1000);
+setTimeout(function(){sp.classList.remove('on');sb.classList.add('pop')},4500);setTimeout(function(){out.textContent="Slow: still loading. The guest left.";run=false},6800)})})();
 
 (function(){var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 function tabs(box,btn,pan,cb){$(btn,box).forEach(function(b,i){b.addEventListener('click',function(){$(btn,box).forEach(function(x){x.setAttribute('aria-selected',x===b)});$(pan,box).forEach(function(p,j){p.classList.toggle('on',i===j)});cb&&cb(i)})})}

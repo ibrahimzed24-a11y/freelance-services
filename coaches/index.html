@@ -122,7 +122,7 @@ var f=g('pgf'),s=g('pgs'),fb=g('fb'),sb=g('sb'),sp=g('sp'),out=g('rout');
 [f,s].forEach(function(el){el.classList.remove('play')});fb.classList.remove('pop');sb.classList.remove('pop');out.textContent='';void f.offsetWidth;
 f.classList.add('play');s.classList.add('play');sp.classList.add('on');
 setTimeout(function(){fb.classList.add('pop');out.textContent='Fast: open. The visitor stays.'},1000);
-setTimeout(function(){sp.classList.remove('on');sb.classList.add('pop');out.textContent='Slow: still loading. The visitor left.';run=false},5800)})})();
+setTimeout(function(){sp.classList.remove('on');sb.classList.add('pop')},4500);setTimeout(function(){out.textContent='Slow: still loading. The visitor left.';run=false},6800)})})();
 // ai chat card
 (function(){var chat=g('chat'),b=g('ask');
 b.addEventListener('click',function(){if(chat.dataset.done)return;chat.dataset.done='1';
