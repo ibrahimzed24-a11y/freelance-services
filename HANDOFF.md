@@ -69,3 +69,10 @@ Dental positioning must stay SEPARATE from Valioz Health.
 Script: /tmp/fetch_seg.py (downloads 2 candidates per subject to /tmp/cand_seg with manifest.json).
 /tmp is ephemeral — re-create from this doc's SUBJECTS if gone. Filter r.get('premium') and
 BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert` (cwebp absent).
+
+## 2026-11-28 23:52 EET - preview review done
+- BUG FIXED (1b9809d): landing generators dropped the `<style>` open tag when replacing the ld+json line (original line ended `</script><style>`); all 8 new landing pages (EN+AR) rendered raw CSS as text. Fixed by restoring `</script><style>`. Lesson: any line-based head edit must preserve trailing tags; always screenshot one generated page per generator run.
+- New preview: https://freelance-services-m5iok3tci-zid16.vercel.app (built from 1b9809d). All 18 new routes + home EN/AR + sitemap verified 200 with correct titles. AR demo URLs are /demo/<seg>/ar/ (NOT /ar/demo/).
+- Visual review passed: salon EN+AR landings, demo salon EN+AR (sample ribbon present), home EN+AR, mobile 390px salon (nav wraps to two rows cleanly). GTM present, 0 broken above-fold images.
+- NOTE: AR pages redirect to EN if visitor lang pref is EN (standard site lang script, same as old pages; use ?lang=ar to force). Home top nav + hero ftabs still show only the 3 old segments (flagged to parent, awaiting decision). New segments reachable from home via the 7-card section.
+- NEXT: awaiting Ibrahim's screenshot review + "انشر" for segments publish. On approval: merge main (0202927) into segments-wip, deploy --prod, push main, verify live, update sitemap if needed.
