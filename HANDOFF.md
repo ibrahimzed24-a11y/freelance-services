@@ -7,31 +7,38 @@ Build and publish 4 approved new segments (Ibrahim approved 8:11pm, parent confi
 beauty salon, dental clinic, cafe, car rental (Gulf angle). EN + AR parity each.
 Dental positioning must stay SEPARATE from Valioz Health.
 
-## Done on this branch
-- d9a9ec1: photo pools in demo/{salon,dental,cafe,car}/img/*.webp (hero.webp, hero-800.webp,
-  + 4 gallery shots per segment). Real Unsplash non-premium photos (premium filtered, AI/render
-  keyword filtered), all credited in PHOTO-CREDITS.md. Contact sheets reviewed visually.
-- Nothing else yet. No pages built.
+## Done on this branch (all committed + pushed to origin/segments-wip)
+- d9a9ec1 photo pools demo/{salon,dental,cafe,car}/img (real Unsplash non-premium, credited).
+- c619603 root thumbs salon/dental/cafe/car.webp (+2 variants) + extra race tiles.
+- 3f344d1 4 landing pages EN: salon/, dental/, cafe/, car-rental/ (from photographers template,
+  full per-segment copy, ld+json, dat JSON, segnav with all 7 segments, audit chips).
+- f2a6530 4 landing pages AR in ar/<seg>/ (full Arabic copy).
+- a0376f5 4 demo sites EN: demo/{salon,dental,cafe,car}/ (gallery+lightbox+filter tabs, packages,
+  steps, faq, booking form, sample ribbon kept, ?embed=1 hides ribbon).
+- 2669276 + 28aea14 4 demo sites AR + preload path fix.
+- faf9bbf home "Pick your field" cards EN+AR (7 cards now).
+- b23711f sitemap entries (16 urls, hreflang pairs, valid XML).
+- All scripts node --check'ed; all referenced images exist; no city/country names in demos.
+- NOTE on demos: built to match the existing demos, which INCLUDES the .sample ribbon.
+  The ribbon question is still unanswered; if Ibrahim says no ribbon, remove the .sample div
+  from demo/*/index.html + demo/*/ar/index.html (the ?embed=1 hook already hides it in embeds).
 
 ## Remaining work, in order
-1. Landing pages: copy photographers/index.html -> salon/index.html, dental/index.html,
-   cafe/index.html, car-rental/index.html (match existing top-level dir naming; sitemap/segnav
-   must agree). Adapt copy per segment. Then ar/<seg>/index.html from ar/photographers/index.html.
-   Rules: plain non-technical client copy; offer ONLY "first month 50% off"; free first concept;
-   before/one month/after method with real data only; never mention AI; no invented prices/results.
-2. Demo sites: demo/{salon,dental,cafe,car}/index.html + ar/index.html, modeled on
-   demo/photographer/ (newest). Must support ?embed=1 (hides ribbon) and include the demo ribbon
-   ONLY if the still-unanswered ribbon question resolves to yes — CHECK WITH PARENT first; ribbon
-   decision is still open as of this writing. No city/country names anywhere in demos ("nearby").
-   Stepwise phone mockups, mostly visuals, real photos from the pools above.
-3. Home page: add 4 cards to the #fields .grid in index.html AND ar/index.html. Also consider the
-   hero .ftabs (currently 3 tabs) — extending it touches the tab JS; test carefully.
-4. segnav links (in brand.js or per-page nav — check how coaches/hospitality/photographers are linked).
-5. sitemap.xml: add 8 new URLs (4 seg + 4 ar) + demo URLs if other demos are listed there.
-6. Extract every <script> from changed pages and `node --check` it (one syntax error blanks the page).
-7. Screenshot review on a preview deploy FIRST (Ibrahim approves by screenshots; "انشر" = publish).
-   Preview: `npx vercel@latest deploy --yes --scope zid16` (token: vault "Vercel token (gate-31)"),
-   browser lease config-b, mobile viewport, check console errors + GTM present (GTM-5NLT6RPM).
+1. Screenshot review on a preview deploy (Ibrahim approves by screenshots; "انشر" = publish).
+   Preview deploy of this branch was started 23:46 EET (log /tmp/preview-deploy.log, may be gone).
+   If needed re-run: `npx vercel@latest deploy --yes --scope zid16` (NOT --prod).
+   Browser lease config-b. Check each new page EN+AR: hero, demos render, race runs, chat demo,
+   images load, no console errors, GTM-5NLT6RPM present, home cards show, mobile layout (390px
+   iframe trick or narrow viewport).
+2. Send screenshots to parent with the publish question for the 4 segments.
+3. Prod deploy ONLY after Ibrahim's "انشر": merge/rebase segments-wip onto main (main has moved:
+   0202927 Bing meta tag — rebase or merge main into segments-wip first), then deploy --prod,
+   then push main. Prod deploy process in Deploy safety below.
+4. Site-wide segnav: the 4 new pages link all 7 segments, but the OLD pages (home, hospitality,
+   photographers, coaches + AR) still show only 3. Optional follow-up: add the 4 new links to the
+   segnav on all old pages EN+AR. Decide with parent whether to include in the same publish.
+5. Hero .ftabs on home still has only 3 tabs (Hospitality/Photographers/Coaches). Extending it
+   touches the tab JS; not done. Optional follow-up.
 
 ## Deploy safety (CRITICAL)
 - Prod is pinned at commit 9500452. The batch 60a893d (photographers fixes, hospitality rework,
