@@ -37,3 +37,24 @@ All AI-generated photos were replaced on 2026-11-28. Only non-premium (free, non
 | demo/photographer family | [Jessica Rockowitz](https://unsplash.com/@jessicarockowitz) | https://unsplash.com/photos/woman-holding-man-and-toddler-hands-during-daytime-5NLCaz2wJXE |
 | demo/photographer rings | [Razieh Bakhtom](https://unsplash.com/@raziii1375) | https://unsplash.com/photos/gold-ring-on-black-surface-4U0i-ZlpyCk |
 | demo/photographer man on street | [Adrian "Rosco" Stef](https://unsplash.com/@roscoadrian) | https://unsplash.com/photos/a-woman-standing-on-a-bridge-with-her-hands-in-her-pockets-P07zY_IAwYc |
+
+| demo/salon/img/hero.webp + hero-800.webp (salon interior) | [Greg Trowman](https://unsplash.com/@gregtrow) | https://unsplash.com/photos/salon-chairs-with-mirrors-and-products-jsuWg7IXx1k |
+| demo/salon/img/cut.webp (blow dry styling) | [delfina pan](https://unsplash.com/@delfipan) | https://unsplash.com/photos/barber-blow-drying-hair-in-salon-wJoB8D3hnzc |
+| demo/salon/img/nails.webp (nail polish bottles) | [Maria Lupan](https://unsplash.com/@luandmario) | https://unsplash.com/photos/a-group-of-plastic-containers-Rlakka_pZMU |
+| demo/salon/img/makeup.webp (makeup application) | [Alena Plotnikova](https://unsplash.com/@alena_horoshaya) | https://unsplash.com/photos/a-woman-getting-her-makeup-done-by-another-woman-H3bUio5s0g0 |
+| demo/salon/img/spa.webp (spa towel and flowers) | [Camille Brodard](https://unsplash.com/@kmile_ch) | https://unsplash.com/photos/white-plastic-pump-bottle-beside-pink-tulips-and-gray-towel-VxAwTeiqDao |
+| demo/dental/img/hero.webp + hero-800.webp (dental clinic chair) | [Atikah Akhtar](https://unsplash.com/@atikahakhtar) | https://unsplash.com/photos/dental-chair-in-clinical-office-XJptUS8nbhs |
+| demo/dental/img/check.webp (dentist examining patient) | [Jonathan Borba](https://unsplash.com/@jonathanborba) | https://unsplash.com/photos/dentists-performing-procedure-in-clinic-hl6uG9cHW5A |
+| demo/dental/img/smile.webp (bright smile) | [Christian Agbede](https://unsplash.com/@chriscreations__) | https://unsplash.com/photos/smiling-young-woman-with-sunlight-on-her-face-Ep3GRB-u-LU |
+| demo/dental/img/tools.webp (dental check close-up) | [Caroline LM](https://unsplash.com/@carocaro1987) | https://unsplash.com/photos/dental-exam-with-mirror-and-tool-8BkF0sTC6Uo |
+| demo/dental/img/recep.webp (clinic hallway) | [Tasha Kostyuk](https://unsplash.com/@tashakostyuk) | https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8 |
+| demo/cafe/img/hero.webp + hero-800.webp (cafe table) | [Margo Evardson](https://unsplash.com/@stadinstudio) | https://unsplash.com/photos/flowers-coffee-and-pastry-on-a-rustic-wooden-table-xCkONKfffuU |
+| demo/cafe/img/barista.webp (espresso pour) | [Nathan Dumlao](https://unsplash.com/@nate_dumlao) | https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-on-silver-and-black-espresso-machine-dvuHNTJxIsg |
+| demo/cafe/img/latte.webp (latte art) | [Kae Ng](https://unsplash.com/@ffkae) | https://unsplash.com/photos/cappuccino-in-brown-mug-_sii6-ed508 |
+| demo/cafe/img/pastry.webp (croissant and coffee) | [montatip lilitsanong](https://unsplash.com/@montatip) | https://unsplash.com/photos/brown-bread-on-white-ceramic-plate-HMIrv2BrZ6Q |
+| demo/cafe/img/people.webp (friends at cafe table) | [Ninthgrid](https://unsplash.com/@ninthgrid_) | https://unsplash.com/photos/a-couple-of-women-sitting-at-a-table-with-a-laptop-r-GycQX8g-k |
+| demo/car/img/hero.webp + hero-800.webp (SUV on beach) | [Luke Bender](https://unsplash.com/@lukebender) | https://unsplash.com/photos/white-wrangler-beside-the-beach-djYhHrz0x1s |
+| demo/car/img/keys.webp (car key handover) | [Roland Denes](https://unsplash.com/@denesroland) | https://unsplash.com/photos/person-holding-mercedes-benz-fob-EWf48MRVUNE |
+| demo/car/img/sedan.webp (sedans on city street) | [Adele Mavlyanova](https://unsplash.com/@adel4k) | https://unsplash.com/photos/busy-city-street-with-cars-and-a-classic-building-eMnJ9zctX-g |
+| demo/car/img/dunes.webp (SUV in desert dunes) | [Nejc Soklič](https://unsplash.com/@nejc_soklic) | https://unsplash.com/photos/white-safari-jeep-driving-on-sand-dunes-LYLfXofkf5k |
+| demo/car/img/night.webp (car in city at night) | [Paul Lichtblau](https://unsplash.com/@laup) | https://unsplash.com/photos/a-dark-car-speeds-through-a-blurry-city-at-night-pQ0_oAtnDqI |
