@@ -76,3 +76,10 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Visual review passed: salon EN+AR landings, demo salon EN+AR (sample ribbon present), home EN+AR, mobile 390px salon (nav wraps to two rows cleanly). GTM present, 0 broken above-fold images.
 - NOTE: AR pages redirect to EN if visitor lang pref is EN (standard site lang script, same as old pages; use ?lang=ar to force). Home top nav + hero ftabs still show only the 3 old segments (flagged to parent, awaiting decision). New segments reachable from home via the 7-card section.
 - NEXT: awaiting Ibrahim's screenshot review + "انشر" for segments publish. On approval: merge main (0202927) into segments-wip, deploy --prod, push main, verify live, update sitemap if needed.
+
+## 2026-11-29 00:01 EET - PUBLISHED: segments + nav-to-7
+- 23:55: 4 segments published to prod (merge a66c352, deploy freelance-services-23ru5vv5v). main + segments-wip pushed.
+- 00:00: nav-to-7 published (54dfdc7, deploy freelance-services-ldac15k94-zid16): home nav + hero ftabs 7 EN/AR; photographers/coaches segnavs 7 EN/AR. Hospitality pages have no segnav (in-page anchors) - unchanged, question flagged to parent.
+- main = segments-wip = 54dfdc7. Prod verified: routes 200, titles, GTM, Bing meta, verification file, desktop+mobile screenshots sent to parent.
+- OPEN for Ibrahim: demo sample ribbon (kept), chef-line, audit-form route (WhatsApp-first recommended), hospitality segnav question.
+- Nav structure notes: home ftabs are static buttons ft0..ft6 + window.FOLD array (sub, href per tab); /brand.js wires them by index. Landing segnavs: <nav class="seg"> with aria-current on own page.
