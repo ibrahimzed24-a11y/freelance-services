@@ -181,3 +181,6 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 ## Nav centering + hospitality hero (Nov 29 ~3:17)
 - brand.js: on load, fonts.ready and debounced resize, the active tab in `.hd nav` / `nav.seg` is scrolled to the centre of its strip. Verified at 390x844 on 12 segment pages (EN+AR).
 - hospitality (EN+AR): `.stage` padding-top 64px -> 92px at <=880px so the kicker pill is not hidden under the header. AR kicker is now one line, "أهلا بك في سولوتيه." (no inline Latin).
+
+## Email logo v2 (Nov 29)
+- solute-email-logo.png at the repo root (618x185, v2 lockup) replaces the retired black/coral file. The repo is static from the root and has no public/ dir, so the URL is https://freelance-services-zid16.vercel.app/solute-email-logo.png after the next approved deploy.
