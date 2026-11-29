@@ -76,3 +76,12 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Visual review passed: salon EN+AR landings, demo salon EN+AR (sample ribbon present), home EN+AR, mobile 390px salon (nav wraps to two rows cleanly). GTM present, 0 broken above-fold images.
 - NOTE: AR pages redirect to EN if visitor lang pref is EN (standard site lang script, same as old pages; use ?lang=ar to force). Home top nav + hero ftabs still show only the 3 old segments (flagged to parent, awaiting decision). New segments reachable from home via the 7-card section.
 - NEXT: awaiting Ibrahim's screenshot review + "انشر" for segments publish. On approval: merge main (0202927) into segments-wip, deploy --prod, push main, verify live, update sitemap if needed.
+
+## 2026-11-29 02:00 EET - segment redesigns (branch redesign-segments)
+- Ibrahim rejected the 4 Soluté segment pages (salon/dental/cafe/car-rental) as photographers-template clones (skeleton similarity 94.9-97%). Rebuilt each as a distinct design, EN first, on branch redesign-segments (off main 54dfdc7).
+- Designs: salon = blush/rose service-menu (menu-card hero, build-an-enquiry demo, speed demo); dental = mint/teal calm-clinic (appointment-card hero, treatments grid, slot-picker demo); cafe = espresso/cream menu-board (dark board hero, photo marquee, tabbed menu demo); car-rental = dark slate+amber fleet (filterable fleet cards, steps, trust band). Each keeps old page's head (GTM, lang script, meta, JSON-LD), GTM noscript, audit form + dat JSON + audit script (auto-currency line removed), brand.js.
+- Latest preview: https://freelance-services-ew5u1y9qu-zid16.vercel.app (commits through d39f59c). Demos click-tested live (salon enquiry totals, cafe tabs, car fleet filter); all inline scripts node --check'd; hero-adjacent images load eagerly (lazy blanks screenshots).
+- Old pages saved pre-edit: /tmp/old-{salon,dental,cafe,car}.html. New sources: /tmp/new-{salon,dental,cafe,car}-{style.css,body.html}.
+- Review set (9 screenshots desktop+390px per segment) sent to parent 2026-11-29 ~02:01 EET for Ibrahim's approval.
+- NEXT: on design approval, build AR versions of the 4 pages (parity), fresh EN+AR screenshot set, publish ONLY on Ibrahim's "انشر" (merge to main, vercel deploy --prod, push main). Prod still serves old pages.
+- Agent expires ~19:20 EET 2026-11-29; if AR is not done, a follow-up agent should pick up from this note.
