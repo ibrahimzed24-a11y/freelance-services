@@ -17,3 +17,12 @@ Cairo/Almarai, Almarai-only stacks at weights other than 400/700, italics, and
 non-zero letter-spacing. Run over every /ar page and every demo/*/ar page;
 expected result: 0 off-system elements. Latin-text elements (brand wordmark,
 $ prices) in other fonts are fine.
+
+EN pages: run analyze_en.py the same way over every EN Soluté page and
+demo/*/index.html. EN system: headings Fraunces, body DM Sans, handwritten
+accents Caveat only. Demo lightbox icon buttons (Arial) are whitelisted.
+Expected: 0 off-system elements.
+
+Screenshot rule: full-viewport (100svh) heroes must be captured at a real
+viewport size (390x844), never inside a tall full-page capture (cover-fit
+upscales a slice and looks blurred).
