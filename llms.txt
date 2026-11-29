@@ -3,16 +3,16 @@
 > Soluté, run by Ibrahim Zid in Cairo: websites for restaurants and hotels, photographers and videographers, and yoga and fitness coaches. Restaurant and hotel website design, restaurant and hotel SEO and AI answers, hotel marketing that starts with your own site, GA4 setup, menu and food-cost review. Background: five years as a chef and two as operations manager in Maldives hotels. Based in Cairo, works worldwide.
 
 ## Pages
-- [Home, all fields](https://freelance-services-zid16.vercel.app/) ([Arabic](https://freelance-services-zid16.vercel.app/ar/))
-- [Services](https://freelance-services-zid16.vercel.app/hospitality/#services)
-- [About](https://freelance-services-zid16.vercel.app/hospitality/#about)
-- [Sample mini-audit](https://freelance-services-zid16.vercel.app/hospitality/#proof)
-- [How it works](https://freelance-services-zid16.vercel.app/hospitality/#how)
+- [Home, all fields](https://solute.pages.dev/) ([Arabic](https://solute.pages.dev/ar/))
+- [Services](https://solute.pages.dev/hospitality/#services)
+- [About](https://solute.pages.dev/hospitality/#about)
+- [Sample mini-audit](https://solute.pages.dev/hospitality/#proof)
+- [How it works](https://solute.pages.dev/hospitality/#how)
 
 ## Pages by field
-- [Restaurants and hotels](https://freelance-services-zid16.vercel.app/hospitality/) ([Arabic](https://freelance-services-zid16.vercel.app/ar/hospitality/))
-- [Photographers and videographers](https://freelance-services-zid16.vercel.app/photographers/) ([Arabic](https://freelance-services-zid16.vercel.app/ar/photographers/))
-- [Yoga and fitness coaches](https://freelance-services-zid16.vercel.app/coaches/) ([Arabic](https://freelance-services-zid16.vercel.app/ar/coaches/))
+- [Restaurants and hotels](https://solute.pages.dev/hospitality/) ([Arabic](https://solute.pages.dev/ar/hospitality/))
+- [Photographers and videographers](https://solute.pages.dev/photographers/) ([Arabic](https://solute.pages.dev/ar/photographers/))
+- [Yoga and fitness coaches](https://solute.pages.dev/coaches/) ([Arabic](https://solute.pages.dev/ar/coaches/))
 
 ## Offer
 - Restaurant and hotel website design: one-page site from $99, first 5 clients $79. Full multi-page site priced after the free first concept. For hotels, the base of hotel marketing.
@@ -24,7 +24,7 @@
 - Prices are shown in the local currency of the visitor's country on the site (EGP, SAR, AED, QAR, KWD, BHD, OMR), USD elsewhere.
 
 ## Free mini-audit
-Send a website address, get 3 things to fix by email within 48 hours: [Request the mini-audit](https://freelance-services-zid16.vercel.app/#audit)
+Send a website address, get 3 things to fix by email within 48 hours: [Request the mini-audit](https://solute.pages.dev/#audit)
 
 ## Contact
 - Email: ibrahim.zed24@gmail.com
