@@ -268,3 +268,5 @@ img[src*=sticker],.fig img,.hero img{border-radius:var(--r)}
 html[lang="en"] .hero h1 mark{background:linear-gradient(transparent 50%,var(--apricot-l) 50%)}
 @media(max-width:600px){html[lang="en"] .hb .stamp{position:absolute;inset-inline-end:16px;bottom:-20px;width:92px;margin:0;transform:rotate(-6deg)}
 html[lang="en"] .hb .fbody{padding-bottom:88px}}
+/* AR hero: highlight band tuned to Cairo line box */
+html[lang="ar"] .hero h1 mark{background:linear-gradient(transparent 48%,var(--apricot-l) 48%)}

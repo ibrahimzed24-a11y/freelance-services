@@ -164,3 +164,10 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Screenshots MUST be served over local HTTP (python3 -m http.server): all asset links are absolute (/brand.css, /brand/logo...). file:// renders unstyled. Heroes using 100svh/sticky (.stage) must be shot at true 390x844, never tall windows.
 - Copy freeze 2:57: no copy rewrites until the copywriting research playbook lands (Ibrahim called demo cafe AR hero copy cheesy).
 - Pending Ibrahim: Fraunces keep/revert (1/2); EN pay layout parity; AR stamp sticker.
+
+## Round 3:00 (parent defects)
+- demo/restaurant: <=480px header (brand nowrap 19px, smaller Reserve) so "Ember & Olive" stays one line.
+- brand.css: AR hero mark band stop 48% (Cairo line box).
+- ar/hospitality kicker: "Soluté" on its own line; .hand made inline-block (br was dead inside flex).
+- Inline-Latin inventory on other AR pages (GA4, SEO/GEO, PDF, Rose & Comb, Soluté) NOT changed: awaiting Ibrahim's call.
+- Audits: AR 0, EN 0 off-system.
