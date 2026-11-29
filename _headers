@@ -1,0 +1,5 @@
+/pay/*
+  X-Robots-Tag: noindex, follow
+
+/demo/*
+  X-Robots-Tag: noindex, follow
