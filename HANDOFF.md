@@ -101,3 +101,8 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Server-side WhatsApp delivery (sending TO Ibrahim without visitor pressing send) would need Meta WhatsApp Business Cloud API: app + phone number ID + permanent token + a small endpoint holding the token. Free tier exists but needs Meta business setup; wa.me route works today at zero setup.
 - Latest preview: https://freelance-services-almxl99jx-zid16.vercel.app
 - NEXT: nothing on prod. Publish still gated on Ibrahim's انشر for the segment redesign set; /start publish needs his OK too (new page).
+
+## 2026-11-29 02:17 EET - bidi fix + VERCEL DEPLOY LIMIT HIT
+- Fixed AR mixed-direction glitches (aeb6d73, pushed): cafe board line "دفعة طازجة الساعة الثامنة والثانية" (words), cafe hours + dental slot times in Arabic-Indic digits (٧:٠٠–٢٣:٠٠, ٦:٣٠ مساء). Rule: clock times in Arabic runs = Arabic-Indic digits or words; $ prices and counts (5 مقاعد, 50%) stay Latin digits.
+- VERCEL LIMIT: account hit free-tier cap "more than 100 deployments/day, try again in 24 hours" at ~02:15 EET 2026-11-29. The bidi fix is committed+pushed but NOT on any preview/prod. Preview https://freelance-services-almxl99jx-zid16.vercel.app still serves pre-fix cafe/dental text. Prod publish (on انشر) will also fail until the limit resets (~02:15 EET 2026-11-30). Follow-up agent: retry `npx vercel deploy --yes --scope zid16` after reset, verify the fix live, tell parent the fresh preview URL.
+- Verified the fix via local renders (google-chrome headless on python http.server serving /tmp/freelance-services; fonts are self-hosted so render is faithful) - mobile 390px first, then desktop + full-page cafe. Screenshots sent to parent.
