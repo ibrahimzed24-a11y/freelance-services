@@ -15,7 +15,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="alternate" hreflang="en" href="https://freelance-services-zid16.vercel.app/pay/"><link rel="alternate" hreflang="ar" href="https://freelance-services-zid16.vercel.app/ar/pay/"><link rel="canonical" href="https://freelance-services-zid16.vercel.app/ar/pay/"><meta name="robots" content="noindex,follow"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/favicon-180.png">
 <style>
   @font-face{font-family:'IBM Plex Sans Arabic';src:url('/fonts/a4.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'IBM Plex Sans Arabic';src:url('/fonts/a7.woff2') format('woff2');font-weight:700;font-display:swap}
-  [dir=rtl] .option .name,[dir=rtl] h1,[dir=rtl] .wm{font-family:inherit}[dir=rtl] .option .price .arrow{display:inline-block;transform:scaleX(-1)}[dir=rtl] .offer{border-left:1.5px solid var(--line);border-right:4px solid var(--terra)}[dir=rtl] .option .price{padding-left:0;padding-right:8px}[dir=rtl] .hi{font-family:inherit;font-size:20px;font-weight:700}
+  [dir=rtl] .offer{border-left:1.5px solid var(--line);border-right:4px solid var(--terra)}
 
   @font-face{font-family:'Caveat';src:url('/fonts/dmsans-normal.woff2') format('woff2');font-weight:400 700;font-display:swap}
   @font-face {
@@ -59,17 +59,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   header { text-align: center; margin-bottom: 30px; }
   .wm{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:30px;color:var(--terra);margin-bottom:14px;letter-spacing:-.01em}
   .hi {
-    font-family: 'Caveat', cursive;
-    font-size: 26px;
+    font-family: Cairo, Almarai, system-ui, sans-serif;
+    font-size: 21px;
+    font-weight: 700;
     color: var(--terra);
-    margin-bottom: 4px;
+    margin-bottom: 6px;
   }
   h1 {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: Cairo, Almarai, system-ui, sans-serif;
     font-size: 34px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: 0;
+    line-height: 1.4;
     margin-bottom: 10px;
   }
   .intro {
@@ -80,16 +81,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 
   /* option cards */
-  .options { display: flex; flex-direction: column; gap: 14px; margin: 30px 0 8px; }
+  .options { display: flex; flex-direction: column; gap: 18px; margin: 34px 0 10px; }
   .option {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
+    display: block;
     background: var(--card);
     border: 1.5px solid var(--line);
     border-radius: 14px;
-    padding: 18px 20px;
+    padding: 20px 22px;
     color: inherit;
     text-decoration: none;
     transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
@@ -100,22 +98,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     box-shadow: 0 3px 10px rgba(35,27,22,.07);
     outline: none;
   }
+  .option .top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .option .name {
-    font-family: 'Fraunces', Georgia, serif;
-    font-weight: 600;
+    font-family: Cairo, Almarai, system-ui, sans-serif;
+    font-weight: 700;
     font-size: 18px;
-    margin-bottom: 3px;
   }
-  .option .desc { color: var(--muted); font-size: 13.5px; }
+  .option .desc { display: block; color: var(--muted); font-size: 14px; line-height: 1.75; margin-top: 6px; }
   .option .price {
-    font-family: 'Caveat', cursive;
-    font-size: 27px;
-    font-weight: 600;
+    font-family: Cairo, Almarai, system-ui, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
     color: var(--terra);
     white-space: nowrap;
-    padding-left: 8px;
   }
-  .option .price .arrow { font-family: 'Caveat', cursive; color: var(--muted); font-size: 24px; }
+  .option .price .arrow { font-family: inherit; color: var(--muted); font-size: 20px; }
   .option .price .was {
     text-decoration: line-through;
     color: var(--muted);
@@ -138,10 +135,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     line-height: 1.5;
   }
   .offer .offer-title {
-    font-family: 'Caveat', cursive;
-    font-size: 24px;
+    font-family: Cairo, Almarai, system-ui, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
     color: var(--terra);
-    margin-bottom: 2px;
+    margin-bottom: 4px;
   }
   .offer strong { color: var(--terra-dark); }
 
@@ -168,8 +166,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .polaroid img { width: 100%; display: block; }
   .polaroid figcaption {
-    font-family: 'Caveat', cursive;
-    font-size: 22px;
+    font-family: Almarai, Cairo, system-ui, sans-serif;
+    font-size: 15px;
     color: var(--muted);
     padding-top: 10px;
   }
@@ -183,8 +181,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     margin: 34px 0 0;
   }
   .next .kicker {
-    font-family: 'Caveat', cursive;
-    font-size: 24px;
+    font-family: Cairo, Almarai, system-ui, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
     color: var(--olive);
     margin-bottom: 12px;
   }
@@ -193,7 +192,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     counter-increment: step;
     display: flex;
     gap: 12px;
-    padding: 7px 0;
+    padding: 9px 0;
     font-size: 14.5px;
     color: var(--ink);
   }
@@ -293,7 +292,7 @@ html{letter-spacing:0}
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="wrap" role="main">
-  <p style="margin-bottom:18px;font-size:14px;display:flex;justify-content:space-between"><a href="/" style="color:var(--terra);text-decoration:none">&rsaquo; Soluté</a></p>
+  <p style="margin-bottom:18px;font-size:14px;display:flex;justify-content:space-between"><a href="/" style="color:var(--terra);text-decoration:none">&lsaquo; Soluté</a></p>
   <header>
     <p class="wm"><img src="/brand/logo-light.svg" alt="Soluté" width="146" height="46" style="height:46px;width:auto"></p>
     <p class="hi">شكرا لاختيارك Soluté</p>
@@ -308,36 +307,36 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="options">
     <div class="option option-static">
-      <span>
-        <span class="name">الفكرة الأولى</span><br>
-        <span class="desc">نظرة أولى مجانية على اتجاه موقعك الجديد. تدفع فقط إذا قررت المتابعة.</span>
+      <span class="top">
+        <span class="name">الفكرة الأولى</span>
+        <span class="price">مجانا</span>
       </span>
-      <span class="price">مجانا</span>
+      <span class="desc">نظرة أولى مجانية على اتجاه موقعك الجديد. تدفع فقط إذا قررت المتابعة.</span>
     </div>
     <!-- audit option hidden 28 Nov 2026 (PayPal link still priced $39); restore by uncommenting. PayPal link: https://www.paypal.com/ncp/payment/MA2KNZ5G9LH7N
 <a class="option" href="https://www.paypal.com/ncp/payment/MA2KNZ5G9LH7N">
-      <span>
-        <span class="name">مراجعة كاملة للموقع</span><br>
-        <span class="desc">مراجعة مكتوبة لموقعك الحالي: السرعة والجوال والبحث وما يجب إصلاحه أولا.</span>
+      <span class="top">
+        <span class="name">مراجعة كاملة للموقع</span>
+        <span class="price"><span dir="ltr">$49</span><span class="arrow"> &rsaquo;</span></span>
       </span>
-      <span class="price"><span dir="ltr">$49</span><span class="arrow"> &rsaquo;</span></span>
+      <span class="desc">مراجعة مكتوبة لموقعك الحالي: السرعة والجوال والبحث وما يجب إصلاحه أولا.</span>
     </a>
     -->
 
     <a class="option" href="https://www.paypal.com/ncp/payment/FZ5FTKDM7KJBQ">
-      <span>
-        <span class="name">عربون المشروع</span><br>
-        <span class="desc">احجز موعد البناء. تدخل المبلغ الذي اتفقنا عليه.</span>
+      <span class="top">
+        <span class="name">عربون المشروع</span>
+        <span class="price">مبلغ حر<span class="arrow"> &rsaquo;</span></span>
       </span>
-      <span class="price">مبلغ حر<span class="arrow"> &rsaquo;</span></span>
+      <span class="desc">احجز موعد البناء. تدخل المبلغ الذي اتفقنا عليه.</span>
     </a>
 
     <a class="option" href="https://www.paypal.com/ncp/payment/FZ5FTKDM7KJBQ">
-      <span>
-        <span class="name">شيء آخر</span><br>
-        <span class="desc">أي مبلغ آخر اتفقنا عليه.</span>
+      <span class="top">
+        <span class="name">شيء آخر</span>
+        <span class="price">مبلغ حر<span class="arrow"> &rsaquo;</span></span>
       </span>
-      <span class="price">مبلغ حر<span class="arrow"> &rsaquo;</span></span>
+      <span class="desc">أي مبلغ آخر اتفقنا عليه.</span>
     </a>
   </div>
 

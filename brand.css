@@ -26,6 +26,7 @@ html{-webkit-text-size-adjust:100%}
 body{background:var(--cream);color:var(--ink)}
 h1,h2,h3,.brand,.card b,.price,.big{font-family:Nunito,"DM Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
 [lang=ar] h1,[lang=ar] h2,[lang=ar] h3{letter-spacing:0}
+[lang=ar] .brand,[lang=ar] .card b,[lang=ar] .price,[lang=ar] .big,[lang=ar] .tg{letter-spacing:0}
 h1{line-height:1.08}
 .hand,.hi,.kick{font-family:"DM Sans",system-ui,sans-serif!important;font-weight:700;font-size:14px!important;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-d)!important;display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:var(--pill);background:var(--terra-xl);box-shadow:inset 0 0 0 1px #F6B8A655}
 [lang=ar] .hand,[lang=ar] .hi,[lang=ar] .kick{letter-spacing:0;text-transform:none;font-size:17px!important}
@@ -56,6 +57,7 @@ h1{line-height:1.08}
 .ftabs{display:inline-flex;gap:4px;padding:5px;margin:0 auto 18px;background:rgba(255,255,255,.75);border-radius:var(--pill);box-shadow:var(--sh2),inset 0 0 0 1px var(--line);position:relative;z-index:2;flex-wrap:nowrap;max-width:100%}
 .hb .hero.fold{text-align:center}
 .ftab{appearance:none;border:0;background:transparent;color:var(--ink2);font:700 clamp(13px,1.6vw,16px) "DM Sans",sans-serif;padding:0 clamp(12px,2.4vw,26px);min-height:46px;border-radius:var(--pill);cursor:pointer;transition:background .25s,color .25s,box-shadow .25s,transform .2s;white-space:nowrap}
+[lang=ar] .ftab{font-family:Cairo,Almarai,system-ui,sans-serif}
 .ftab:hover{background:var(--cream2)}
 .ftab[aria-selected=true]{background:var(--g-cta);color:#fff;box-shadow:var(--shc);transform:none}
 .fbody{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:clamp(24px,5vw,60px);box-shadow:var(--sh3);position:relative;text-align:start;transition:transform .35s}
@@ -67,6 +69,7 @@ h1{line-height:1.08}
 .fbody .btns{justify-content:flex-start}
 .fbody .note{max-width:520px;margin-top:22px;padding-inline-end:clamp(0px,14vw,170px);color:var(--mute)}
 .stamp{position:absolute;inset-inline-end:clamp(14px,4vw,50px);bottom:clamp(14px,3vw,30px);width:clamp(92px,11vw,132px);aspect-ratio:1;border-radius:50%;background:var(--g-studio);color:var(--teal-d);display:grid;place-items:center;text-align:center;padding:10px;font:800 clamp(13px,1.5vw,17px)/1.1 Nunito,sans-serif;box-shadow:var(--sh2),inset 0 2px 0 rgba(255,255,255,.6);transition:transform .35s}
+[lang=ar] .stamp{font-family:Cairo,Almarai,system-ui,sans-serif}
 .fbody:hover .stamp{transform:rotate(8deg) scale(1.06)}
 @media(max-width:600px){.hb .hero.fold{text-align:center}.fbody{text-align:center}.fbody .btns{justify-content:center}.fbody p,.fbody .sub{text-align:center;margin-inline:auto}.stamp{position:static;margin:18px auto 0;width:104px}.fbody .note{padding-inline-end:0}.ftab{padding:0 10px;font-size:13px}.ftabs{gap:2px}}
 /* sections */
@@ -131,7 +134,7 @@ p>a[href="/"],p>a[href="/ar/"],p>a[href$="/"]:only-child{display:inline-flex;ali
 .mq:hover .mqi{animation-play-state:paused}
 .mqi span{font:800 clamp(15px,2vw,19px) Nunito,"DM Sans",sans-serif;color:var(--teal-d);background:#fff;border-radius:var(--pill);padding:10px 22px;margin:0 7px;box-shadow:var(--sh1);white-space:nowrap}
 @keyframes mq{to{transform:translateX(-50%)}}.mq.story{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.mq.story .mqi{animation-duration:18s}.mq.story .mqi span{background:var(--tc);color:#fff}
-[lang=ar] .mqi span{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+[lang=ar] .mqi span{font-family:Almarai,Cairo,system-ui,sans-serif;font-weight:700}
 @media(prefers-reduced-motion:reduce){.mqi{animation:none}}
 .hero h1 mark,.sub b{background:linear-gradient(transparent 60%,var(--apricot-l) 60%);display:inline;line-height:inherit}
 #services .grid,#fields .grid{max-width:1060px;margin-inline:auto}
