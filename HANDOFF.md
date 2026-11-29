@@ -171,3 +171,4 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - ar/hospitality kicker: "Soluté" on its own line; .hand made inline-block (br was dead inside flex).
 - Inline-Latin inventory on other AR pages (GA4, SEO/GEO, PDF, Rose & Comb, Soluté) NOT changed: awaiting Ibrahim's call.
 - Audits: AR 0, EN 0 off-system.
+- demo/restaurant: extra <=300px header rule (device mock iframe is 256px wide) so Reserve clears frame edge.
