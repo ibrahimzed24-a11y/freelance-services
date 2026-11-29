@@ -172,3 +172,8 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Inline-Latin inventory on other AR pages (GA4, SEO/GEO, PDF, Rose & Comb, Soluté) NOT changed: awaiting Ibrahim's call.
 - Audits: AR 0, EN 0 off-system.
 - demo/restaurant: extra <=300px header rule (device mock iframe is 256px wide) so Reserve clears frame edge.
+
+## No-inline-Latin in Arabic (Ibrahim 2026-11-29, option 1)
+- All AR pages (ar/*, demo/*/ar): Latin terms written in Arabic. Soluté in sentences/titles/meta/links -> سولوتيه; GA4 -> تحليلات جوجل; SEO -> تحسين محركات البحث; SEO+GEO -> تحسين محركات البحث وإجابات الذكاء الاصطناعي; PDF -> بي دي إف; Rose & Comb -> روز آند كومب; ChatGPT -> تشات جي بي تي; English image aria-labels -> Arabic captions.
+- Latin kept only standalone: logo wordmark, JSON-LD brand name, and `<span dir="ltr">Soluté</span>` on its own line (ar/hospitality kicker, ar/pay PayPal name line, which must match the real PayPal merchant name).
+- Lint: python3 tools/font-audit/lint_inline_latin.py (exit 1 on any hit). Run with the font audits before every report.
