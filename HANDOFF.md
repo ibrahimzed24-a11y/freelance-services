@@ -85,3 +85,10 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Review set (9 screenshots desktop+390px per segment) sent to parent 2026-11-29 ~02:01 EET for Ibrahim's approval.
 - NEXT: on design approval, build AR versions of the 4 pages (parity), fresh EN+AR screenshot set, publish ONLY on Ibrahim's "انشر" (merge to main, vercel deploy --prod, push main). Prod still serves old pages.
 - Agent expires ~19:20 EET 2026-11-29; if AR is not done, a follow-up agent should pick up from this note.
+
+## 2026-11-29 02:10 EET - AR versions built, awaiting انشر
+- Designs approved by Ibrahim 02:02 EET. Car-rental fleet photos fixed first (d1daac0): sedan=white sedan by sea, SUV=Jeep Wrangler beach, van=white passenger van at airport drop-off; new files demo/car/img/fleet-{sedan,suv,van}.webp (old demo files kept, demo uses them with honest captions). Photo CDN ids: sedan photo-1623869675781-80aa31012a5a, van photo-1787028331201-75a0abb8ab0e (unsplash.com, non-premium); SUV from earlier pool (Luke Bender, /photos/djYhHrz0x1s). Unsplash napi now 401s from sandbox; photos fetched via cloud browser page src extraction.
+- AR versions of all 4 pages (404230e): ar/<seg>/index.html = old AR head (Arabic meta/ld+json, dir=rtl) + new CSS with RTL patches (font paths ../../, text-align flips, faq margin flip, salon wapprev radius flip, cafe marquee padding-left+direction:ltr) + translated Arabic body + old AR audit section/dat/audit-script (geo auto-currency line removed, same as EN). Car filter uses data-c attributes; cafe menu keys are Arabic tab labels.
+- All inline scripts node --check'd. AR demos click-tested live (salon enquiry $85 Arabic preview, cafe tabs, car filter). 16-shot EN+AR review set sent to parent ~02:10 EET.
+- Latest preview: https://freelance-services-22ip4eqan-zid16.vercel.app (force AR with ?lang=ar; the lang script redirects to EN for EN-pref visitors otherwise).
+- NEXT: publish ONLY on Ibrahim's انشر: merge redesign-segments into main, vercel deploy --prod, push main, verify live EN+AR, update sitemap if the old one lists old pages. Old live pages stay until then.
