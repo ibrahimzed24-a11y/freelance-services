@@ -64,6 +64,9 @@ input.bad{border-color:var(--err);outline-color:var(--err)}
 .wabtn{display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;border-radius:999px;padding:14px 26px;font-weight:700;font-size:16.5px;text-decoration:none;box-shadow:0 6px 14px rgba(31,168,85,.3)}
 .wabtn:hover{transform:translateY(-2px)}
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color:var(--mute);font-size:13px}
+#cta{position:fixed;inset-inline:16px;bottom:16px;z-index:60;display:none;min-height:52px;align-items:center;justify-content:center;background:var(--g-cta);color:#fff;border-radius:999px;box-shadow:0 14px 30px rgba(23,26,30,.18);font-weight:700;text-decoration:none;transform:translateY(130%);transition:transform .35s}
+#cta.on{transform:none}
+@media(max-width:700px){#cta{display:flex}footer{padding-bottom:96px}}
 @media(max-width:560px){.hd{padding:8px 10px;flex-direction:column;gap:6px}.seg{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}.seg::-webkit-scrollbar{display:none}.seg a{padding:7px 10px;font-size:13.5px;flex:none}form{padding:20px 16px}}
 
 .free{margin-top:52px}
@@ -75,10 +78,10 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color
 .faq{margin-top:40px}
 .faq h2{font-size:clamp(22px,4vw,28px);text-align:center;margin-bottom:18px}
 .faq details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;margin-bottom:10px;box-shadow:var(--sh1)}
-.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:15.5px;padding:15px 18px;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;font-family:Nunito,"DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:15.5px;padding:16px 20px;display:block;text-align:center;line-height:1.55;font-family:Nunito,"DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--terra);font-weight:800;flex:none}
-.faq details[open] summary::after{content:"–"}
+.faq summary::after{content:"\00A0+";color:var(--terra);font-weight:800}
+.faq details[open] summary::after{content:"\00A0–"}
 .faq details p{color:var(--mute);font-size:14.5px;padding:0 18px 16px;text-align:center}
 </style></head><body>
 <!-- Google Tag Manager (noscript) -->
@@ -129,14 +132,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="faq" id="faq">
 <h2>Questions people ask</h2>
 <details open><summary>Is it really free?</summary><p>Yes. Each business gets one free thing: a demo website, an SEO and AI-answers plan, or a social content plan. There is no card, no trial, and no obligation to buy.</p></details>
-<details><summary>Do you promise first place on Google?</summary><p>No, and you should not trust anyone who does. We make your site clear, fast, and easy for Google and AI tools to read. That gives you a fair chance to be found; nobody can honestly guarantee a ranking.</p></details>
+<details><summary>Do you guarantee first place on Google?</summary><p>No, and you should not trust anyone who does. We make your site clear, fast, and easy for Google and AI tools to read. That gives you a fair chance to be found; nobody can honestly guarantee a ranking.</p></details>
 <details><summary>What happens after I send the form?</summary><p>Your summary opens in WhatsApp, ready to send to Ibrahim. A copy also arrives by email, so nothing is lost. You get a real answer from a person within 48 hours.</p></details>
 <details><summary>Do I need a website already?</summary><p>No. If you have one, share the link and we will look at it. If you do not, the free demo website is a good place to start.</p></details>
 </section>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each business gets one free thing: a demo website, an SEO and AI-answers plan, or a social content plan. There is no card, no trial, and no obligation to buy."}},
-{"@type":"Question","name":"Do you promise first place on Google?","acceptedAnswer":{"@type":"Answer","text":"No, and you should not trust anyone who does. We make your site clear, fast, and easy for Google and AI tools to read. That gives you a fair chance to be found; nobody can honestly guarantee a ranking."}},
+{"@type":"Question","name":"Do you guarantee first place on Google?","acceptedAnswer":{"@type":"Answer","text":"No, and you should not trust anyone who does. We make your site clear, fast, and easy for Google and AI tools to read. That gives you a fair chance to be found; nobody can honestly guarantee a ranking."}},
 {"@type":"Question","name":"What happens after I send the form?","acceptedAnswer":{"@type":"Answer","text":"Your summary opens in WhatsApp, ready to send to Ibrahim. A copy also arrives by email, so nothing is lost. You get a real answer from a person within 48 hours."}},
 {"@type":"Question","name":"Do I need a website already?","acceptedAnswer":{"@type":"Answer","text":"No. If you have one, share the link and we will look at it. If you do not, the free demo website is a good place to start."}}]}
 </script>

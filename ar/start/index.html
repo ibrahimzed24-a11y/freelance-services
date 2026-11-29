@@ -67,6 +67,9 @@ input.bad{border-color:var(--err);outline-color:var(--err)}
 .wabtn{display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;border-radius:999px;padding:14px 26px;font-weight:700;font-size:16.5px;text-decoration:none;box-shadow:0 6px 14px rgba(31,168,85,.3)}
 .wabtn:hover{transform:translateY(-2px)}
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color:var(--mute);font-size:13px}
+#cta{position:fixed;inset-inline:16px;bottom:16px;z-index:60;display:none;min-height:52px;align-items:center;justify-content:center;background:var(--g-cta);color:#fff;border-radius:999px;box-shadow:0 14px 30px rgba(23,26,30,.18);font-weight:700;text-decoration:none;transform:translateY(130%);transition:transform .35s}
+#cta.on{transform:none}
+@media(max-width:700px){#cta{display:flex}footer{padding-bottom:96px}}
 @media(max-width:560px){.hd{padding:8px 10px;flex-direction:column;gap:6px}.seg{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}.seg::-webkit-scrollbar{display:none}.seg a{padding:7px 10px;font-size:13.5px;flex:none}form{padding:20px 16px}}
 
 .free{margin-top:52px}
@@ -78,10 +81,10 @@ footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color
 .faq{margin-top:40px}
 .faq h2{font-size:clamp(22px,4vw,28px);text-align:center;margin-bottom:18px}
 .faq details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;margin-bottom:10px;box-shadow:var(--sh1)}
-.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:15.5px;padding:15px 18px;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;font-family:Nunito,"DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:15.5px;padding:16px 20px;display:block;text-align:center;line-height:1.55;font-family:Cairo,Almarai,system-ui,sans-serif;letter-spacing:0}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--terra);font-weight:800;flex:none}
-.faq details[open] summary::after{content:"–"}
+.faq summary::after{content:"\00A0+";color:var(--terra);font-weight:800}
+.faq details[open] summary::after{content:"\00A0–"}
 .faq details p{color:var(--mute);font-size:14.5px;padding:0 18px 16px;text-align:center}
 </style></head><body>
 <!-- Google Tag Manager (noscript) -->
@@ -95,7 +98,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="wants" role="radiogroup" aria-label="ماذا تريد مجانا">
 <label class="want"><input type="radio" name="want" value="موقع تجريبي مجاني" checked><span class="wc"><span class="dot"><i></i></span><span><b>موقع تجريبي مجاني</b><span>شاهد مشروعك على صفحة حقيقية وسريعة قبل أن تدفع أي شيء.</span></span></span></label>
 <label class="want"><input type="radio" name="want" value="خطة SEO وإجابات ذكاء اصطناعي"><span class="wc"><span class="dot"><i></i></span><span><b>خطة SEO وإجابات ذكاء اصطناعي</b><span>لديك موقع بالفعل؟ احصل على خطة واضحة ليقرأه جوجل وأدوات الذكاء الاصطناعي ويرسلا الناس إليك.</span></span></span></label>
-<label class="want"><input type="radio" name="want" value="خطة محتوى لوسائل التواصل"><span class="wc"><span class="dot"><i></i></span><span><b>خطة محتوى لوسائل التواصل</b><span>سبع أفكار منشورات مع تصاميمها، مبنية حول عملك.</span></span></span></label>
+<label class="want"><input type="radio" name="want" value="خطة محتوى لوسائل التواصل"><span class="wc"><span class="dot"><i></i></span><span><b>خطة محتوى لوسائل التواصل</b><span>سبع أفكار لمنشورات مع تصاميمها، مبنية حول عملك.</span></span></span></label>
 </div>
 <label class="lbl" for="fn">اسمك أو اسم مشروعك <small>(اختياري)</small></label>
 <input type="text" id="fn" autocomplete="name" placeholder="مثال: صالون روز آند كومب">
@@ -127,21 +130,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p class="lead">يحصل كل نشاط على واحدة من هذه الثلاثة، يصنعها شخص حول عملك الحقيقي. اختر ما يساعدك أكثر.</p>
 <div class="freeb"><h3>موقع تجريبي مجاني</h3><p>نبني صفحة واحدة حقيقية وسريعة لنشاطك: خدماتك وأسعارك وصورك، وزر واتساب يحجز منه عملاؤك. سترى بالضبط ما سيراه عملاؤك قبل أن تدفع أي شيء. إن أعجبك نتحدث، وإن لم يعجبك تبقى لك الفكرة.</p></div>
 <div class="freeb"><h3>خطة مجانية لمحركات البحث وإجابات الذكاء الاصطناعي</h3><p>لديك موقع بالفعل. نراجعه ونرسل لك خطة قصيرة وواضحة: ما الذي يجب إصلاحه كي يفهم جوجل صفحاتك، وما الذي تكتبه كي تستطيع أدوات الذكاء الاصطناعي مثل ChatGPT الإجابة عن نشاطك وتوجيه الناس إليك. خطوات بسيطة بلا مصطلحات معقدة.</p></div>
-<div class="freeb"><h3>خطة محتوى مجانية للتواصل الاجتماعي</h3><p>سبع أفكار منشورات مع تصاميم مطابقة، مبنية حول عملك الحقيقي: ماذا تنشر، وماذا تقول، ومتى. يمكنك استخدامها بنفسك حتى لو لم نعمل معًا.</p></div>
+<div class="freeb"><h3>خطة محتوى مجانية للتواصل الاجتماعي</h3><p>سبع أفكار لمنشورات مع تصاميم مطابقة، مبنية حول عملك الحقيقي: ماذا تنشر، وماذا تقول، ومتى. يمكنك استخدامها بنفسك حتى لو لم نعمل معًا.</p></div>
 </section>
 <section class="faq" id="faq">
 <h2>أسئلة يطرحها الناس</h2>
 <details open><summary>هل هي مجانية حقًا؟</summary><p>نعم. يحصل كل نشاط على شيء واحد مجاني: موقع تجريبي، أو خطة لمحركات البحث وإجابات الذكاء الاصطناعي، أو خطة محتوى للتواصل الاجتماعي. لا بطاقة، ولا فترة تجريبية، ولا التزام بالشراء.</p></details>
-<details><summary>هل تعدون بالمرتبة الأولى على جوجل؟</summary><p>لا، ولا يجب أن تثق بمن يعد بذلك. نجعل موقعك واضحًا وسريعًا وسهل القراءة لجوجل وأدوات الذكاء الاصطناعي. هذا يمنحك فرصة عادلة للظهور، ولا أحد يستطيع ضمان ترتيب بصدق.</p></details>
-<details><summary>ماذا يحدث بعد إرسال النموذج؟</summary><p>يفتح ملخصك في واتساب جاهزًا للإرسال إلى إبراهيم، وتصل نسخة أيضًا عبر البريد الإلكتروني حتى لا يضيع شيء. ستتلقى ردًا حقيقيًا من شخص خلال 48 ساعة.</p></details>
-<details><summary>هل أحتاج إلى موقع بالفعل؟</summary><p>لا. إن كان لديك موقع، شارك الرابط وسنلقي نظرة عليه. وإن لم يكن لديك، فالموقع التجريبي المجاني بداية جيدة.</p></details>
+<details><summary>هل تضمنون المركز الأول في جوجل؟</summary><p>لا، ولا يجب أن تثق بمن يضمن ذلك. نجعل موقعك واضحًا وسريعًا وسهل القراءة لجوجل وأدوات الذكاء الاصطناعي. هذا يمنحك فرصة عادلة للظهور، ولا أحد يستطيع ضمان ترتيب بصدق.</p></details>
+<details><summary>ماذا يحدث بعد إرسال النموذج؟</summary><p>يُفتح ملخصك في واتساب جاهزًا للإرسال إلى إبراهيم، وتصل نسخة أيضًا عبر البريد الإلكتروني حتى لا يضيع شيء. ستتلقى ردًا حقيقيًا من شخص خلال 48 ساعة.</p></details>
+<details><summary>هل أحتاج إلى موقع موجود أصلًا؟</summary><p>لا. إن كان لديك موقع، شارك الرابط وسنلقي نظرة عليه. وإن لم يكن لديك، فالموقع التجريبي المجاني بداية جيدة.</p></details>
 </section>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"هل هي مجانية حقًا؟","acceptedAnswer":{"@type":"Answer","text":"نعم. يحصل كل نشاط على شيء واحد مجاني: موقع تجريبي، أو خطة لمحركات البحث وإجابات الذكاء الاصطناعي، أو خطة محتوى للتواصل الاجتماعي. لا بطاقة، ولا فترة تجريبية، ولا التزام بالشراء."}},
-{"@type":"Question","name":"هل تعدون بالمرتبة الأولى على جوجل؟","acceptedAnswer":{"@type":"Answer","text":"لا، ولا يجب أن تثق بمن يعد بذلك. نجعل موقعك واضحًا وسريعًا وسهل القراءة لجوجل وأدوات الذكاء الاصطناعي. هذا يمنحك فرصة عادلة للظهور، ولا أحد يستطيع ضمان ترتيب بصدق."}},
-{"@type":"Question","name":"ماذا يحدث بعد إرسال النموذج؟","acceptedAnswer":{"@type":"Answer","text":"يفتح ملخصك في واتساب جاهزًا للإرسال إلى إبراهيم، وتصل نسخة أيضًا عبر البريد الإلكتروني حتى لا يضيع شيء. ستتلقى ردًا حقيقيًا من شخص خلال 48 ساعة."}},
-{"@type":"Question","name":"هل أحتاج إلى موقع بالفعل؟","acceptedAnswer":{"@type":"Answer","text":"لا. إن كان لديك موقع، شارك الرابط وسنلقي نظرة عليه. وإن لم يكن لديك، فالموقع التجريبي المجاني بداية جيدة."}}]}
+{"@type":"Question","name":"هل تضمنون المركز الأول في جوجل؟","acceptedAnswer":{"@type":"Answer","text":"لا، ولا يجب أن تثق بمن يضمن ذلك. نجعل موقعك واضحًا وسريعًا وسهل القراءة لجوجل وأدوات الذكاء الاصطناعي. هذا يمنحك فرصة عادلة للظهور، ولا أحد يستطيع ضمان ترتيب بصدق."}},
+{"@type":"Question","name":"ماذا يحدث بعد إرسال النموذج؟","acceptedAnswer":{"@type":"Answer","text":"يُفتح ملخصك في واتساب جاهزًا للإرسال إلى إبراهيم، وتصل نسخة أيضًا عبر البريد الإلكتروني حتى لا يضيع شيء. ستتلقى ردًا حقيقيًا من شخص خلال 48 ساعة."}},
+{"@type":"Question","name":"هل أحتاج إلى موقع موجود أصلًا؟","acceptedAnswer":{"@type":"Answer","text":"لا. إن كان لديك موقع، شارك الرابط وسنلقي نظرة عليه. وإن لم يكن لديك، فالموقع التجريبي المجاني بداية جيدة."}}]}
 </script>
 </main><footer>Soluté يديرها إبراهيم زيد، مصمم مواقع في القاهرة. يرد عليك شخص، لا روبوت.</footer>
 <script src="/brand.js" defer></script>
