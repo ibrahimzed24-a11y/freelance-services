@@ -54,7 +54,15 @@ h1{line-height:1.08}
 .hb:not(:has(.fold)) .hero h1{font-size:clamp(38px,6.2vw,80px);line-height:1.05}
 [lang=ar] .hb:not(:has(.fold)) .hero h1{font-size:clamp(34px,5.4vw,68px);line-height:1.3}
 /* pill tab switcher + layered card */
-.ftabs{display:inline-flex;gap:4px;padding:5px;margin:0 auto 18px;background:rgba(255,255,255,.75);border-radius:var(--pill);box-shadow:var(--sh2),inset 0 0 0 1px var(--line);position:relative;z-index:2;flex-wrap:nowrap;max-width:100%}
+.ftabs{display:inline-flex;gap:4px;padding:6px;margin:0 auto 18px;background:#fff;border-radius:var(--pill);box-shadow:var(--sh2),inset 0 0 0 1px var(--line);position:relative;z-index:2;flex-wrap:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.ftabs::-webkit-scrollbar{display:none}
+/* mobile scroll cues: fade the overflow edge (only where overflow is real) */
+@media(max-width:600px){
+html[dir="ltr"] .ftabs{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 26px);mask-image:linear-gradient(to left,transparent 0,#000 26px)}
+html[dir="rtl"] .ftabs{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 26px);mask-image:linear-gradient(to right,transparent 0,#000 26px)}}
+@media(max-width:640px){
+html[dir="ltr"] .hd nav{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 26px);mask-image:linear-gradient(to left,transparent 0,#000 26px)}
+html[dir="rtl"] .hd nav{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 26px);mask-image:linear-gradient(to right,transparent 0,#000 26px)}}
 .hb .hero.fold{text-align:center}
 .ftab{appearance:none;border:0;background:transparent;color:var(--ink2);font:700 clamp(13px,1.6vw,16px) "DM Sans",sans-serif;padding:0 clamp(12px,2.4vw,26px);min-height:46px;border-radius:var(--pill);cursor:pointer;transition:background .25s,color .25s,box-shadow .25s,transform .2s;white-space:nowrap}
 [lang=ar] .ftab{font-family:Cairo,Almarai,system-ui,sans-serif}
@@ -256,3 +264,7 @@ img[src*=sticker],.fig img,.hero img{border-radius:var(--r)}
 
 .mp.tall.pk{height:432px}
 #wd .mp.tall{height:392px}
+/* EN hero fixes: highlight band tuned to Fraunces line box; stamp anchored to card edge on mobile */
+html[lang="en"] .hero h1 mark{background:linear-gradient(transparent 50%,var(--apricot-l) 50%)}
+@media(max-width:600px){html[lang="en"] .hb .stamp{position:absolute;inset-inline-end:16px;bottom:-20px;width:92px;margin:0;transform:rotate(-6deg)}
+html[lang="en"] .hb .fbody{padding-bottom:88px}}
