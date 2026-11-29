@@ -67,22 +67,22 @@ input.bad{border-color:var(--err);outline-color:var(--err)}
 .wabtn{display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;border-radius:999px;padding:14px 26px;font-weight:700;font-size:16.5px;text-decoration:none;box-shadow:0 6px 14px rgba(31,168,85,.3)}
 .wabtn:hover{transform:translateY(-2px)}
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;text-align:center;color:var(--mute);font-size:13px}
-@media(max-width:560px){.hd{padding:6px 8px 6px 14px}.seg a{padding:7px 10px;font-size:13.5px}form{padding:20px 16px}}
+@media(max-width:560px){.hd{padding:8px 10px;flex-direction:column;gap:6px}.seg{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}.seg::-webkit-scrollbar{display:none}.seg a{padding:7px 10px;font-size:13.5px;flex:none}form{padding:20px 16px}}
 
 .free{margin-top:52px}
 .free h2{font-size:clamp(22px,4vw,28px);text-align:center;margin-bottom:8px}
 .free .lead{color:var(--mute);text-align:center;font-size:15px;max-width:520px;margin:0 auto 20px}
-.freeb{background:var(--card);border:1.5px solid var(--line);border-radius:20px;box-shadow:var(--sh1);padding:18px 20px;margin-bottom:12px}
+.freeb{background:var(--card);border:1.5px solid var(--line);border-radius:20px;box-shadow:var(--sh1);padding:18px 20px;margin-bottom:12px;text-align:center}
 .freeb h3{font-size:17px;margin-bottom:6px;letter-spacing:0}
 .freeb p{color:var(--mute);font-size:14.5px}
 .faq{margin-top:40px}
 .faq h2{font-size:clamp(22px,4vw,28px);text-align:center;margin-bottom:18px}
 .faq details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;margin-bottom:10px;box-shadow:var(--sh1)}
-.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:15.5px;padding:15px 18px;font-family:Nunito,"DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:15.5px;padding:15px 18px;display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;font-family:Nunito,"DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;letter-spacing:0}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";float:left;color:var(--terra);font-weight:800}
+.faq summary::after{content:"+";color:var(--terra);font-weight:800;flex:none}
 .faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--mute);font-size:14.5px;padding:0 18px 16px}
+.faq details p{color:var(--mute);font-size:14.5px;padding:0 18px 16px;text-align:center}
 </style></head><body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5NLT6RPM"
