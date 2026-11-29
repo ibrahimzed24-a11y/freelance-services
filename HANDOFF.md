@@ -154,3 +154,13 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - Audit counts: EN off-system Latin els 94 (Nunito stacks) -> 0. Arial only on demo lightbox × ‹ › buttons (intentional, whitelisted in tools/font-audit/analyze_en.py... the AR analyze.py IS committed).
 - EN pay defect (parent-reported thin faces): fixed via real Caveat 700 + Fraunces h1. EN/AR pay layout parity proposal still HELD (parent asking Ibrahim).
 - demo/cafe/ar "blurry sushi hero" = SCREENSHOT ARTIFACT: my 2400px-tall capture window made the 100svh hero cover-fit upscale a slice of the (vetted, sharp) hero.webp. True 390x844 render is sharp. No asset change needed. Lesson: screenshot full-viewport heroes at real viewport size (390x844), not in tall full-page captures.
+
+## 2026-11-29 ~03:00 EET — nav pill + EN hero + hospitality reduced-motion (HEAD 41fe1e9)
+- .ftabs (homepage EN+AR only): bg now solid #fff (was rgba .75 -> seam over hero blob), overflow-x:auto + hidden scrollbar, padding 6px, 26px mask fade at overflow edge scoped to <=600px, dir-aware (ltr fades right, rtl left).
+- .hd nav (segment pages + start, 14 files EN+AR): same 26px fade cue scoped to <=640px (was scrollable with no cue).
+- EN-only hero fixes in brand.css (html[lang="en"]): h1 mark gradient stop 50% (Fraunces line box; AR stays 62% for Cairo); mobile .stamp is an anchored sticker (absolute, inset-inline-end:16px, bottom:-20px, 92px, rotate(-6deg)) + .fbody padding-bottom:88px. PROPOSAL PENDING: same sticker for AR homepage stamp.
+- hospitality/index.html + ar/hospitality/index.html: reduced-motion + <=880px path made .device lose translateX(-50%) centering (rendered clipped right, covering caption). New media block (max-width:880px and reduced-motion): .right flex column, .device static, .cap static. Normal scroll-driven hero untouched.
+- Screenshots/audit artifacts: /tmp/shots6/ (v2/v3 = fixed states). EN audit (18 pages): 0 off-system.
+- Screenshots MUST be served over local HTTP (python3 -m http.server): all asset links are absolute (/brand.css, /brand/logo...). file:// renders unstyled. Heroes using 100svh/sticky (.stage) must be shot at true 390x844, never tall windows.
+- Copy freeze 2:57: no copy rewrites until the copywriting research playbook lands (Ibrahim called demo cafe AR hero copy cheesy).
+- Pending Ibrahim: Fraunces keep/revert (1/2); EN pay layout parity; AR stamp sticker.
