@@ -184,3 +184,7 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 
 ## Email logo v2 (Nov 29)
 - solute-email-logo.png at the repo root (618x185, v2 lockup) replaces the retired black/coral file. The repo is static from the root and has no public/ dir, so the URL is https://freelance-services-zid16.vercel.app/solute-email-logo.png after the next approved deploy.
+
+## Email logo final naming (Nov 29)
+- solute-email-logo-teal.png (root, 618x185 v2 lockup) is the new file. After the next approved deploy: https://freelance-services-zid16.vercel.app/solute-email-logo-teal.png
+- solute-email-logo.png (old name) is restored to the retired version, unchanged from main, so nothing already pointing at it moves.
