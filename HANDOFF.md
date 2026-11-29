@@ -188,3 +188,8 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 ## Email logo final naming (Nov 29)
 - solute-email-logo-teal.png (root, 824x247 v4 teal/terra lockup, transparent) is the new file. After the next approved deploy: https://freelance-services-zid16.vercel.app/solute-email-logo-teal.png
 - solute-email-logo.png (old name) is restored to the retired version, unchanged from main, so nothing already pointing at it moves.
+
+## Nav edge fades + start privacy line (Nov 29 ~3:58)
+- brand.js/brand.css: tab strips (`.hd nav`, `nav.seg`, `.ftabs`) fade BOTH edges at <=640px, only on the side that still has hidden tabs (--fl/--fr set from scroll position, RTL-aware). cafe, car-rental, dental, salon (EN+AR) do not load brand.css, so they carry the same rule inline.
+- /start and /ar/start: one sentence under the submit button saying name, email and WhatsApp go to Ibrahim by WhatsApp and email and are saved in his own contact list. Code truth: the form sends (1) a WhatsApp message to +201203455111, (2) an email via web3forms, (3) a POST to freelance-crm-zid.vercel.app/api/intake (his CRM), plus page-view/lead tracking events to the same app and GA4/GTM.
+- The "first month 50% off" claim is grounded in Ibrahim's own messages of Nov 28 (7:41pm "اول شهر بيبقي ٥٠٪ خصم", 8:01pm voice note referring to "the 50% we discussed"); kept as is.

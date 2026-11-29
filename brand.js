@@ -31,3 +31,11 @@ tabs.forEach(function(t,i){t.addEventListener('click',function(){pick(i)});t.add
 /* centre the active nav tab inside the scrollable nav on load (no page scroll) */
 (function(){function go(){document.querySelectorAll('.hd nav, nav.seg').forEach(function(n){var a=n.querySelector('[aria-current]');if(!a||n.scrollWidth<=n.clientWidth+1)return;var r=a.getBoundingClientRect(),q=n.getBoundingClientRect();n.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2)})}
 if(document.readyState==='complete')go();else window.addEventListener('load',go);var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(go,120)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)})();
+
+/* edge fades on scrollable tab strips: fade only the side that still has hidden content */
+(function(){
+function edges(n){var max=n.scrollWidth-n.clientWidth;if(max<=2){n.style.setProperty('--fl','0px');n.style.setProperty('--fr','0px');return}
+var rtl=getComputedStyle(n).direction==='rtl',p=rtl?max+n.scrollLeft:n.scrollLeft;
+n.style.setProperty('--fl',p>2?'26px':'0px');n.style.setProperty('--fr',p<max-2?'26px':'0px')}
+function init(){var l=document.querySelectorAll('.hd nav,nav.seg,.ftabs');for(var i=0;i<l.length;i++){(function(n){edges(n);n.addEventListener('scroll',function(){edges(n)},{passive:true});window.addEventListener('resize',function(){edges(n)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){edges(n)});setTimeout(function(){edges(n)},400);setTimeout(function(){edges(n)},900)})(l[i])}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
