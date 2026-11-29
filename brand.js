@@ -28,3 +28,6 @@ var tabs=d.querySelectorAll('.ftab');if(tabs.length&&window.FOLD){var sub=d.getE
 function pick(i,f){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});sub.textContent=FOLD[i][0];ln.href=FOLD[i][1];pn.setAttribute('aria-labelledby','ft'+i);if(f)tabs[i].focus()}
 tabs.forEach(function(t,i){t.addEventListener('click',function(){pick(i)});t.addEventListener('keydown',function(e){var n=tabs.length,rtl=d.dir==='rtl'||d.documentElement.dir==='rtl',k=e.key,x=-1;if(k==='ArrowRight')x=(i+(rtl?-1:1)+n)%n;else if(k==='ArrowLeft')x=(i+(rtl?1:-1)+n)%n;else if(k==='Home')x=0;else if(k==='End')x=n-1;if(x>-1){e.preventDefault();pick(x,1)}})});}
 })();
+/* centre the active nav tab inside the scrollable nav on load (no page scroll) */
+(function(){function go(){document.querySelectorAll('.hd nav, nav.seg').forEach(function(n){var a=n.querySelector('[aria-current]');if(!a||n.scrollWidth<=n.clientWidth+1)return;var r=a.getBoundingClientRect(),q=n.getBoundingClientRect();n.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2)})}
+if(document.readyState==='complete')go();else window.addEventListener('load',go);var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(go,120)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)})();

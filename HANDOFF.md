@@ -177,3 +177,7 @@ BAD regex (3d render/illustration/vector/ai). Convert with ImageMagick `convert`
 - All AR pages (ar/*, demo/*/ar): Latin terms written in Arabic. Soluté in sentences/titles/meta/links -> سولوتيه; GA4 -> تحليلات جوجل; SEO -> تحسين محركات البحث; SEO+GEO -> تحسين محركات البحث وإجابات الذكاء الاصطناعي; PDF -> بي دي إف; Rose & Comb -> روز آند كومب; ChatGPT -> تشات جي بي تي; English image aria-labels -> Arabic captions.
 - Latin kept only standalone: logo wordmark, JSON-LD brand name, and `<span dir="ltr">Soluté</span>` on its own line (ar/hospitality kicker, ar/pay PayPal name line, which must match the real PayPal merchant name).
 - Lint: python3 tools/font-audit/lint_inline_latin.py (exit 1 on any hit). Run with the font audits before every report.
+
+## Nav centering + hospitality hero (Nov 29 ~3:17)
+- brand.js: on load, fonts.ready and debounced resize, the active tab in `.hd nav` / `nav.seg` is scrolled to the centre of its strip. Verified at 390x844 on 12 segment pages (EN+AR).
+- hospitality (EN+AR): `.stage` padding-top 64px -> 92px at <=880px so the kicker pill is not hidden under the header. AR kicker is now one line, "أهلا بك في سولوتيه." (no inline Latin).
