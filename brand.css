@@ -24,7 +24,7 @@
 }
 html{-webkit-text-size-adjust:100%}
 body{background:var(--cream);color:var(--ink)}
-h1,h2,h3,.brand,.card b,.price,.big{font-family:Nunito,"DM Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+h1,h2,h3,.brand,.card b,.price,.big{font-family:Fraunces,"DM Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
 [lang=ar] h1,[lang=ar] h2,[lang=ar] h3{letter-spacing:0}
 [lang=ar] .brand,[lang=ar] .card b,[lang=ar] .price,[lang=ar] .big,[lang=ar] .tg{letter-spacing:0}
 h1{line-height:1.08}
@@ -68,7 +68,7 @@ h1{line-height:1.08}
 .fbody h1{margin-top:0}
 .fbody .btns{justify-content:flex-start}
 .fbody .note{max-width:520px;margin-top:22px;padding-inline-end:clamp(0px,14vw,170px);color:var(--mute)}
-.stamp{position:absolute;inset-inline-end:clamp(14px,4vw,50px);bottom:clamp(14px,3vw,30px);width:clamp(92px,11vw,132px);aspect-ratio:1;border-radius:50%;background:var(--g-studio);color:var(--teal-d);display:grid;place-items:center;text-align:center;padding:10px;font:800 clamp(13px,1.5vw,17px)/1.1 Nunito,sans-serif;box-shadow:var(--sh2),inset 0 2px 0 rgba(255,255,255,.6);transition:transform .35s}
+.stamp{position:absolute;inset-inline-end:clamp(14px,4vw,50px);bottom:clamp(14px,3vw,30px);width:clamp(92px,11vw,132px);aspect-ratio:1;border-radius:50%;background:var(--g-studio);color:var(--teal-d);display:grid;place-items:center;text-align:center;padding:10px;font:800 clamp(13px,1.5vw,17px)/1.1 Fraunces,serif;box-shadow:var(--sh2),inset 0 2px 0 rgba(255,255,255,.6);transition:transform .35s}
 [lang=ar] .stamp{font-family:Cairo,Almarai,system-ui,sans-serif}
 .fbody:hover .stamp{transform:rotate(8deg) scale(1.06)}
 @media(max-width:600px){.hb .hero.fold{text-align:center}.fbody{text-align:center}.fbody .btns{justify-content:center}.fbody p,.fbody .sub{text-align:center;margin-inline:auto}.stamp{position:static;margin:18px auto 0;width:104px}.fbody .note{padding-inline-end:0}.ftab{padding:0 10px;font-size:13px}.ftabs{gap:2px}}
@@ -90,7 +90,7 @@ h1{line-height:1.08}
 .line{border-top:0}
 .sec.line{border-top:0}
 .st .it{padding:48px 20px 22px}
-.st .it::before{background:var(--g-cta)!important;color:#fff!important;border:0!important;width:44px!important;height:44px!important;border-radius:50%!important;box-shadow:var(--shc);top:-22px!important;font-family:Nunito,sans-serif;font-weight:800;font-size:20px}
+.st .it::before{background:var(--g-cta)!important;color:#fff!important;border:0!important;width:44px!important;height:44px!important;border-radius:50%!important;box-shadow:var(--shc);top:-22px!important;font-family:Fraunces,serif;font-weight:800;font-size:20px}
 a{text-decoration-color:var(--terra);text-decoration-thickness:2px;text-underline-offset:3px}
 a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:var(--pill)}
 .dm img{transition:transform .6s}.dm:hover img{transform:scale(1.05)}.dm{overflow:hidden}
@@ -103,7 +103,7 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--
 .ft{background:var(--teal-d);color:var(--cream);padding:56px 5vw 48px;margin-top:0;border-radius:var(--r-lg) var(--r-lg) 0 0}
 .fti{max-width:720px;margin:0 auto;display:grid;gap:16px;justify-items:center;text-align:center}
 .ft img{height:46px;width:auto}
-.tg{font-family:Nunito,sans-serif;font-weight:800;font-size:clamp(24px,4vw,34px);color:var(--apricot)}
+.tg{font-family:Fraunces,serif;font-weight:800;font-size:clamp(24px,4vw,34px);color:var(--apricot)}
 .fwho{color:#D5DEDC;font-size:15px;max-width:560px}
 .fl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .fl a{background:rgba(255,255,255,.1);border-radius:var(--pill);padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;color:var(--cream);text-decoration:none;font-weight:700;font-size:15px;transition:background .2s,transform .2s}
@@ -132,7 +132,7 @@ p>a[href="/"],p>a[href="/ar/"],p>a[href$="/"]:only-child{display:inline-flex;ali
 .mq{background:transparent;overflow:hidden;padding:22px 0;direction:ltr}
 .mqi{display:flex;width:max-content;animation:mq 34s linear infinite}
 .mq:hover .mqi{animation-play-state:paused}
-.mqi span{font:800 clamp(15px,2vw,19px) Nunito,"DM Sans",sans-serif;color:var(--teal-d);background:#fff;border-radius:var(--pill);padding:10px 22px;margin:0 7px;box-shadow:var(--sh1);white-space:nowrap}
+.mqi span{font:800 clamp(15px,2vw,19px) Fraunces,"DM Sans",serif;color:var(--teal-d);background:#fff;border-radius:var(--pill);padding:10px 22px;margin:0 7px;box-shadow:var(--sh1);white-space:nowrap}
 @keyframes mq{to{transform:translateX(-50%)}}.mq.story{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.mq.story .mqi{animation-duration:18s}.mq.story .mqi span{background:var(--tc);color:#fff}
 [lang=ar] .mqi span{font-family:Almarai,Cairo,system-ui,sans-serif;font-weight:700}
 @media(prefers-reduced-motion:reduce){.mqi{animation:none}}
@@ -158,9 +158,9 @@ p>a[href="/"],p>a[href="/ar/"],p>a[href$="/"]:only-child{display:inline-flex;ali
 button[data-c]{min-height:44px;min-width:56px;border-radius:99px}.skip:focus{min-height:44px}
 button,.mini,.mini.go{min-height:44px}
 .jump a{min-height:44px;display:inline-flex;align-items:center}
-@font-face{font-family:Fraunces;src:url(/fonts/nunito-800.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:Fraunces;src:url(/fonts/nunito-800.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
-@font-face{font-family:Caveat;src:url(/fonts/nunito-800.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:Caveat;src:url(/fonts/caveat-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
 .wm{color:var(--terra-d)!important}
 img[src*=sticker],.fig img,.hero img{border-radius:var(--r)}
 .card i,.card em,a:not(.btn):not(.btn2):not(.zb):not(.mini):not(.card):not(.fl a){--x:0}
