@@ -5,7 +5,7 @@
   var L = AR
     ? { title: 'الأسعار بعملتك (تقريبية)', pick: 'العملة', note: 'تقريبي. الدفع بالدولار الأمريكي (USD).', upd: 'آخر تحديث للأسعار', tbc: 'غير متاح بعد', pkgs: [['Start', 'ستارت'], ['Found', 'فاوند'], ['Complete', 'الكاملة']] }
     : { title: 'Approximate prices in your currency', pick: 'Currency', note: 'Approximate. The payment is in USD.', upd: 'Rates last updated', tbc: 'rate to be confirmed', pkgs: [['Start', 'Start'], ['Found', 'Found'], ['Complete', 'Complete']] };
-  var PRICES = { Start: 290, Found: 490, Complete: 199 };
+  var PRICES = { Start: 149, Found: 490, Complete: 299 };
 
   function regionDefault() {
     var saved = null;
