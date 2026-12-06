@@ -170,5 +170,5 @@ footer a{color:var(--teal-dark);text-decoration:none}
 d.addEventListener('click',function(e){var a=e.target.closest('.lsw-m a');if(a&&a.getAttribute('href')){var c=a.getAttribute('data-l');if(c)document.cookie='zs-lang='+c+'; Path=/; Max-Age=31536000; SameSite=Lax';if(location.hash&&a.getAttribute('href').indexOf('#')<0){a.setAttribute('href',a.getAttribute('href')+location.hash);}}});
 document.addEventListener('click',function(e){if(!d.contains(e.target))d.removeAttribute('open');});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.hasAttribute('open')){d.removeAttribute('open');d.querySelector('summary').focus();}});})();
-</script></body>
+</script><script src="/brand.js" defer></script></body>
 </html>
