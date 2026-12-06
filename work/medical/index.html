@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta content="index,follow" name="robots"/><link href="https://solute.nilesupplies.com/work/medical/" rel="canonical"/><link href="https://solute.nilesupplies.com/work/medical/" hreflang="en" rel="alternate"/><link href="https://solute.nilesupplies.com/work/medical/ar/" hreflang="ar" rel="alternate"/><link href="https://solute.nilesupplies.com/work/medical/" hreflang="x-default" rel="alternate"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Nile Care Clinic | Medical clinic website example by Soluté</title>
+<meta content="An example medical clinic website built by Soluté: services and prices in plain words, and a checkup booked in a minute. Nile Care Clinic is made up." name="description"/>
+<meta content="#F5F9FC" name="theme-color"/>
+<link href="/favicon-32.png" rel="icon"/>
+<link as="font" crossorigin="" href="/fonts/fraunces-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/fonts/dmsans-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="image" fetchpriority="high" href="img/hero-800.webp" imagesizes="100vw" imagesrcset="img/hero-800.webp 800w, img/hero.webp 1600w" rel="preload"/>
+<style>
+@font-face{font-family:"Sora";src:url(/fonts/sora.woff2);font-weight:400 700;font-display:swap}
+
+@font-face{font-family:"Rubik";src:url(/fonts/rubik.woff2);font-weight:400 700;font-display:swap}
+:root{--bg:#F5F9FC;--bg2:#E7EFF7;--card:#FFFFFF;--cream:#0F2438;--mute:#5A7085;--cop:#1F6FB2;--copd:#17527F;--line:#D8E4EF}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Rubik",system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Sora",Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 6vw}
+.skip{position:absolute;top:-60px;left:10px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:200}
+.skip:focus{top:10px}
+.pageline{background:var(--cop);color:#FFFFFF;text-align:center;font-size:13px;font-weight:700;padding:8px 5vw;line-height:1.35}
+.pageline a{text-underline-offset:3px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{max-width:1120px;margin:0 auto;padding:0 6vw;height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:"Sora",serif;font-weight:600;font-size:21px;text-decoration:none}
+.brand i{color:var(--cop)}
+nav{display:none;gap:28px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--cop)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:99px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--cop);background:var(--cop);color:#FFFFFF;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{background:#fff;border-color:#fff;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:var(--cream)}
+.btn.ghost:hover{background:var(--cream);color:#FFFFFF}
+.btn.sm{min-height:44px;padding:0 20px;font-size:15px}
+:focus-visible{outline:3px solid var(--cop);outline-offset:3px}
+.hero{position:relative;min-height:calc(100svh - 64px - 34px);display:grid;place-items:center;text-align:center;overflow:hidden;isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:slow 22s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(15,10,6,.45),rgba(15,10,6,.7))}
+@keyframes slow{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero .in{padding:68px 6vw;max-width:780px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--cop);margin-bottom:16px}
+.hero h1{font-size:clamp(40px,8vw,80px);margin-bottom:20px}
+.hero p{font-size:clamp(17px,2.4vw,21px);max-width:560px;margin:0 auto 32px;color:#F1E3CE}
+.cta{display:grid;gap:12px;max-width:340px;margin:0 auto}
+.cta .btn{width:100%;min-height:54px}
+section{padding:84px 0}
+.center{text-align:center}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--cop);margin-bottom:12px}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:16px}
+.lead{max-width:600px;margin:0 auto;color:var(--mute);font-size:18px}
+.tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:4px;max-width:520px;margin:28px auto 28px;background:var(--card);padding:4px;border-radius:24px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;min-height:46px;border:0;border-radius:99px;background:none;color:var(--mute);cursor:pointer;transition:.2s}
+.tabs button[aria-pressed=true]{background:var(--cream);color:#FFFFFF}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.grid figure{flex:0 0 calc((100% - 10px)/2);position:relative;overflow:hidden;border-radius:16px;aspect-ratio:4/5;cursor:pointer;background:var(--card);padding:0;border:0;display:block;width:100%}
+.grid figure.hide{display:none}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.grid figure:hover img{transform:scale(1.05)}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 12px 12px;background:linear-gradient(transparent,rgba(10,6,3,.8));font-size:14px;font-weight:600;text-align:left;opacity:0;transition:.3s}
+.grid figure:hover figcaption,.grid figure:focus-within figcaption{opacity:1}
+.grid button{all:unset;display:block;width:100%;height:100%;cursor:pointer}
+.grid button:focus-visible{outline:3px solid var(--cop);outline-offset:-3px}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about{display:grid;gap:32px;align-items:center}
+.about img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;max-height:560px}
+.about p{color:var(--mute);margin-bottom:12px}
+.pk{display:grid;gap:16px;margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 24px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.card.hl{border-color:var(--cop);box-shadow:0 0 0 1px var(--cop)}
+.card h3{font-size:26px}
+.card .pr{font-family:"Sora",serif;font-size:38px;color:var(--cop);margin:8px 0}
+.card ul{list-style:none;padding:0;margin:8px 0 20px;color:var(--mute);flex:1}
+.card li{padding:8px 0;border-bottom:1px dashed var(--line)}
+.card li:last-child{border:0}
+.note{text-align:center;color:var(--mute);font-size:14px;margin-top:20px}
+.steps{display:grid;gap:16px;margin-top:44px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 24px;text-align:center}
+.step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--cop);color:#FFFFFF;margin:0 auto 12px;font-family:"Sora",serif;font-size:21px}
+.step h3{font-size:22px;margin-bottom:4px}
+.step p{color:var(--mute);font-size:16px}
+details{max-width:720px;margin:0 auto;border-bottom:1px solid var(--line);text-align:left}
+details:first-of-type{margin-top:40px;border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:700;padding:20px 40px 20px 0;position:relative;min-height:56px;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--cop);transition:transform .25s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{color:var(--mute);padding:0 0 20px}
+form{max-width:560px;margin:36px auto 0;display:grid;gap:12px;text-align:left}
+.row2{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-size:17px;min-height:52px;padding:12px 16px;border-radius:16px;border:2px solid transparent;background:#fff;color:#FFFFFF;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{min-height:56px;margin-top:4px}
+.ok{display:none;text-align:center;background:var(--card);border:1px solid var(--cop);border-radius:16px;padding:20px;font-weight:600}
+.ok.on{display:block}
+footer{background:var(--bg2);color:var(--mute);text-align:center;padding:44px 6vw 40px;font-size:15px}
+footer .brand{color:var(--cream);display:inline-block;margin-bottom:8px}
+footer p{max-width:560px;margin:4px auto}
+footer a{color:var(--cop);text-underline-offset:3px}
+.lb{position:fixed;inset:0;background:rgba(8,5,3,.96);z-index:300;display:none;align-items:center;justify-content:center;padding:64px 12px 120px}
+.lb.on{display:flex}
+.lb img{max-height:100%;max-width:100%;width:auto;border-radius:8px;object-fit:contain;animation:fade .3s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:2px solid var(--cream);background:rgba(23,19,15,.7);color:var(--cream);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb .x{top:10px;right:10px}
+.lb .pv{bottom:10px;left:calc(50% - 60px)}
+.lb .nx{bottom:10px;left:calc(50% + 12px)}
+.lb p{position:absolute;bottom:84px;left:14px;right:14px;text-align:center;font-size:14px;color:var(--mute);pointer-events:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(min-width:700px){
+nav{display:flex}
+.cta{grid-template-columns:1fr 1fr;max-width:480px}
+.grid{gap:12px}.grid figure{flex-basis:calc((100% - 42px)/4)}
+.tabs{grid-template-columns:repeat(4,1fr);border-radius:99px}
+.about{grid-template-columns:1fr 1fr;gap:56px}
+.pk,.steps{grid-template-columns:repeat(3,1fr)}
+.row2{grid-template-columns:1fr 1fr}
+.lb .pv{left:14px;bottom:auto;top:50%}
+.lb .nx{left:auto;right:14px;bottom:auto;top:50%}
+.lb p{bottom:18px}.lb{padding:64px 80px 56px}
+}
+@media(max-width:699px){.about{text-align:center}.hd .btn{min-height:44px;padding:0 20px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img,.lb img{animation:none}.rv{opacity:1;transform:none;transition:none}.btn,.grid img{transition:none}}
+.hero h1,.hero p{color:#fff}.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.65)}.hero .btn.ghost:hover{background:#fff;color:var(--cream)}header{border-bottom:1px solid var(--line)}mark{background:linear-gradient(transparent 70%,var(--apricot-l,#F6C9B4) 70%)!important;padding:0!important;border-radius:0!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lnk{display:inline-block;font-weight:600;text-decoration:underline;text-underline-offset:4px;font-size:15.5px;margin-top:4px;color:inherit}
+.stamp{display:none!important}
+.mn{display:contents}.mn summary{display:none}
+@media(max-width:560px){.mn{display:block;position:relative;order:2}.mn summary{display:block;list-style:none;cursor:pointer;font-size:12.5px;font-weight:600;border:1.5px solid var(--line,#d9c9a8);border-radius:99px;padding:4px 8px}.mn summary::-webkit-details-marker{display:none}.mn nav.shn{display:none;position:absolute;top:calc(100% + 6px);inset-inline-start:0;flex-direction:column;gap:4px;background:var(--card,#fff);border:1px solid var(--line,#d9c9a8);border-radius:16px;padding:8px;box-shadow:0 12px 28px rgba(0,0,0,.14);z-index:95;min-width:200px;margin:0;width:auto;overflow:visible}.mn[open] nav.shn{display:flex}.shc{margin-left:auto}.shl{order:3}}
+/* language control */
+.shl{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;min-width:48px;padding:0 12px;border:1.5px solid var(--line,#d9c9a8);border-radius:99px;font-size:12.5px;font-weight:700;text-decoration:none;color:inherit;opacity:1;margin-inline-start:4px;white-space:nowrap}
+.shl:hover{border-color:currentColor}
+
+@media(max-width:560px){.shl,.shc{min-height:44px}.shl{min-width:52px;padding:0 8px}}
+/* order+mark+marquee */
+.shl{opacity:1}
+@media(max-width:560px){.mn{order:2}.shc{order:3;margin-left:auto}.shl{order:4;margin-inline-start:0}}
+mark{background:linear-gradient(var(--apricot-l,#F6C9B4),var(--apricot-l,#F6C9B4)) 0 86%/100% .42em no-repeat!important;padding:0!important;border-radius:0!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+/* mark + marquee fix */
+mark{background:none!important;color:inherit!important;padding:0!important;border-radius:0!important;text-decoration:underline!important;text-decoration-thickness:.1em!important;text-underline-offset:.13em!important;text-decoration-color:var(--apricot-l,#F6C9B4)!important;text-decoration-skip-ink:none!important}
+.mq{overflow:hidden!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)!important;mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)!important}
+/* mark alignment, same peach block as before */
+mark{background:var(--apricot-l,#F6C9B4)!important;color:inherit!important;padding:0 .1em!important;border-radius:8px!important;text-decoration:none!important;-webkit-box-decoration-break:clone!important;box-decoration-break:clone!important;line-height:1!important;display:inline-block;margin:0 .04em}
+/* floating cta: reserve its height so nothing is covered */
+body.hascta{padding-bottom:88px}
+#cta{bottom:12px;left:50%;transform:translateX(-50%);max-width:min(420px,calc(100% - 24px));border-radius:99px;box-shadow:0 8px 22px rgba(35,27,22,.22)}
+#cta.on{display:flex}
+@media(max-width:560px){body.hascta{padding-bottom:96px}#cta{bottom:14px}}
+.exbar{background:#fff4e5;color:#5a3d12;border-bottom:1px solid #e8d3b3;font-size:13px;line-height:1.5;padding:9px 4vw;text-align:center}.exbar b{font-weight:700}</style>
+<script>if(/[?&]embed=1/.test(location.search)){var st=document.createElement("style");st.textContent=".pageline{display:none}";document.head.appendChild(st)}</script><style id="shcss">.shb{order:1}.mn{order:2}.shc{order:3;margin-left:auto}
+
+.mn{display:block;position:relative;order:2}
+.mn summary{display:block;list-style:none;cursor:pointer;font-size:12.5px;font-weight:600;border:1.5px solid var(--line,#d9c9a8);border-radius:99px;padding:4px 8px}
+.mn summary::-webkit-details-marker{display:none}
+.mn nav.shn{display:none;position:absolute;top:calc(100% + 6px);inset-inline-start:0;flex-direction:column;gap:4px;background:var(--card,#fff);border:1px solid var(--line,#d9c9a8);border-radius:16px;padding:8px;box-shadow:0 12px 28px rgba(0,0,0,.14);z-index:95;min-width:200px;margin:0;width:auto;overflow:visible}
+.mn[open] nav.shn{display:flex}
+header.sh{padding:0}
+.sh{position:sticky;top:0;z-index:80;background:var(--bg,var(--paper,#F3EBDD));border-bottom:1px solid var(--line,#d9c9a8)}
+.shd{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 4vw}
+.shb{display:flex;align-items:center;text-decoration:none;flex:0 0 auto}
+.shb img{height:26px;width:auto;display:block}
+.shc{margin-left:auto;background:var(--tc,var(--teal,#C9452A));color:#fff;border-radius:99px;padding:8px 12px;font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
+.shc:hover{filter:brightness(.94)}
+.shn a{font-size:13.5px;font-weight:600;text-decoration:none;border:1.5px solid var(--line,#d9c9a8);border-radius:99px;padding:4px 12px;color:inherit;white-space:nowrap}
+.shn a:hover{border-color:currentColor}
+.shl{font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:inherit;opacity:.85}
+.sback{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;text-decoration:none;opacity:.72;border:1px solid currentColor;border-radius:99px;padding:4px 8px;white-space:nowrap}
+.sback:hover{opacity:1}
+.sbf{border-top:1px solid var(--line,#e3e0d8);padding:20px 5vw 28px;text-align:center;font-size:12.5px;opacity:.75}
+.sbf a{color:inherit}
+body.hascta{padding-bottom:96px}
+#cta{position:fixed;inset-inline:0;left:0;right:0;bottom:14px;margin-inline:auto;width:max-content;transform:none;z-index:90;display:none;min-height:52px;align-items:center;justify-content:center;background:var(--g-cta,var(--tc,var(--teal,#C9452A)));color:#fff;border-radius:99px;box-shadow:0 8px 22px rgba(35,27,22,.22);font-weight:700;font-size:14px;text-decoration:none;padding:12px 20px;text-align:center;max-width:min(420px,calc(100% - 24px))}
+#cta.on{display:flex;transform:none}
+html{scroll-padding-top:76px}
+@media(max-width:560px){.shd{gap:4px 8px;padding:8px 3vw}.shb img{height:22px}.shc{padding:8px 12px;font-size:12.5px}.shl{font-size:12px}.shn a{padding:4px 8px;font-size:12.5px}}
+</style><style id="ux">.sback{min-height:44px;padding-inline:12px}.sbf a{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px}.brand{min-height:44px;display:inline-flex;align-items:center}footer a,footer .brand{display:inline-flex;align-items:center;min-height:44px}footer p a{padding-inline:4px}footer p{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}</style><link href="/btn3d.css?v=15" rel="stylesheet"/><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-5Z4Q3557PY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-5Z4Q3557PY");</script><style id="solafont">@font-face{font-family:"SolaDisplay";src:url(/fonts/sora.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:"SolaArabic";src:url(/fonts/almarai-400-ar.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"SolaArabic";src:url(/fonts/almarai-700-ar.woff2) format("woff2");font-weight:700;font-display:swap}.solaname{font-family:"SolaDisplay","Manrope",system-ui,sans-serif;font-size:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit}[lang="ar"] .solaname{font-family:"SolaArabic",system-ui,sans-serif}h1 .solaname,h2 .solaname,h3 .solaname,h4 .solaname,.eyebrow .solaname,.kicker .solaname,.kick .solaname,.brand .solaname,.btn .solaname,button .solaname,a.btn .solaname,strong .solaname,b .solaname{font-weight:800}</style><link as="font" crossorigin="" href="/fonts/dmsans-normal.woff2" rel="preload" type="font/woff2"/><style id="dmsans-fallback-metrics">@font-face{font-family:"DM Sans Fallback";src:local("Liberation Sans"),local("Arial");size-adjust:103.617%;ascent-override:95.737%;descent-override:29.918%;line-gap-override:0%}</style><style id="langsw-css">
+.lsw{position:relative;display:inline-block;font-size:14px;line-height:1;vertical-align:middle}
+.shd .lsw{order:4}
+.lsw>summary{list-style:none;display:inline-flex;align-items:center;gap:6px;border:1.5px solid currentColor;border-radius:99px;padding:6px 10px;font-weight:600;cursor:pointer;opacity:.92}
+.lsw>summary::-webkit-details-marker{display:none}
+.lsw>summary{position:relative;min-height:0;margin:0;background:transparent;box-shadow:none;width:auto}
+.lsw>summary::before,.lsw>summary::after{content:none!important;display:none!important}
+.lsw,.lsw:first-of-type{border:0;padding:0;background:transparent;box-shadow:none;min-height:0;max-width:none;margin-block:0;text-align:start}
+.hd,.hi{min-height:64px;height:auto;padding-block:8px}
+.hd .brand,.hi .brand{flex-shrink:1;min-width:0}
+@media(max-width:480px){.hd,.hi{gap:6px 8px}.hd .brand,.hi .brand{font-size:clamp(16px,4.4vw,20px)}.hd .lsw,.hi .lsw{margin-inline-start:auto;flex-shrink:0}}
+.lsw>summary:hover{opacity:1}
+.lsw>summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.lsw svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
+.lsw .lsw-ch{width:11px;height:11px;opacity:.75;transition:transform .15s}
+.lsw[open] .lsw-ch{transform:rotate(180deg)}
+.lsw-c{font-size:12.5px;letter-spacing:.06em;font-weight:700}
+.lsw-m{position:absolute;inset-inline-start:auto;inset-inline-end:0;top:calc(100% + 8px);min-width:200px;background:#fff;color:#231B16;border:1px solid #d9c9a8;border-radius:14px;box-shadow:0 12px 28px rgba(35,27,22,.2);padding:6px;margin:0;list-style:none;z-index:90}
+.lsw-m a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 11px;border-radius:9px;text-decoration:none;color:#231B16;font-weight:600;font-size:13.5px;white-space:nowrap}
+.lsw-m a:hover,.lsw-m a:focus-visible{background:#F3EBDD}
+.lsw-m a:focus-visible{outline:2px solid #231B16;outline-offset:-2px}
+.lsw-m a[aria-current="true"]{background:#F3EBDD}
+.lsw-m a[aria-current="true"] .ln::after{content:" ✓";font-size:11px}
+.lsw-m .lc{font-size:11px;letter-spacing:.12em;color:#5f5045;font-weight:700}
+.shn a.shn-start{font-weight:800}
+.hd,.hi{flex-wrap:wrap}
+.hd .lsw,.hi .lsw{margin-inline-start:auto}
+.hd .lsw>summary,.hi .lsw>summary{padding:4px 8px;gap:5px;font-size:12px}
+.hd .lsw .lsw-ch,.hi .lsw .lsw-ch{display:none}
+@media(max-width:480px){.lsw>summary{padding:5px 9px;gap:5px}.lsw-m{min-width:186px}}
+</style><style id="sola-inline-logo-css">svg.sola-inline-logo{height:1.02em!important;width:auto!important;max-width:none!important;display:inline-block!important;vertical-align:-.2em;overflow:visible;flex-shrink:0;color:#C1654A;stroke:none;stroke-width:0;margin-inline:.06em}.btn svg.sola-inline-logo,.sola-btn svg.sola-inline-logo,button svg.sola-inline-logo{color:inherit;margin-inline:.3em}.sola-word-lock{white-space:nowrap;display:inline}</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="hd"><a class="sback" href="/work/">Soluté</a><a class="brand" href="#top">Nile <i>Care</i> Clinic</a><nav aria-label="Sections"><a href="#work">The clinic</a><a href="#about">About</a><a href="#packages">Services</a><a href="#faq">Questions</a></nav><details class="lsw"><summary aria-label="Language: English. Change language"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"></path></svg><span class="lsw-c">EN</span><svg aria-hidden="true" class="lsw-ch" focusable="false" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></svg></summary><ul class="lsw-m"><li><a aria-current="true" data-l="en" href="/work/medical/" hreflang="en" lang="en"><span class="ln">ENGLISH</span><span class="lc">EN</span></a></li><li><a data-l="ar" href="/work/medical/ar/" hreflang="ar" lang="ar"><span class="ln">العربية</span><span class="lc">AR</span></a></li></ul></details><a class="btn sm" href="#enquire">Book</a></div></header>
+<div class="exbar" role="note">Example site built by Soluté · <b>Nile Care Clinic</b> is a made-up company, not a real medical clinic</div>
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+<img alt="A doctor consulting a patient in a clinic room" fetchpriority="high" height="900" sizes="100vw" src="img/hero-800.webp" srcset="img/hero-800.webp 800w, img/hero.webp 1600w" width="1600"/>
+<div class="in">
+<p class="eyebrow">Consultations, lab tests and check-ups</p>
+<h1>A calm clinic for clear answers.</h1>
+<p>Clear prices, careful care and booking that takes a minute.</p>
+<div class="cta"><a class="btn" href="#enquire">Book a checkup</a><a class="btn ghost" href="#work">See the clinic</a></div>
+</div>
+</section>
+<section id="work"><div class="wrap center">
+<p class="kicker">The clinic</p><h2>A look inside.</h2>
+<p class="lead">Tap any photo to see it large.</p>
+<div aria-label="Filter the gallery" class="tabs" role="group"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="treat">Services</button><button aria-pressed="false" data-f="clinic">Clinic</button><button aria-pressed="false" data-f="patients">Patients</button></div>
+<div class="grid" id="grid">
+<figure data-c="treat"><button aria-label="Open photo: a checkup in progress" data-full="img/check-l.webp"><img alt="A doctor examining a patient" height="1124" loading="lazy" src="img/check.webp" width="900"/><figcaption>A checkup in progress</figcaption></button></figure>
+<figure data-c="treat"><button aria-label="Open photo: gentle cleaning" data-full="img/tools-l.webp"><img alt="A calm examination room" height="800" loading="lazy" src="img/tools.webp" width="1200"/><figcaption>A calm examination</figcaption></button></figure>
+<figure data-c="clinic"><button aria-label="Open photo: bright hallways" data-full="img/recep-l.webp"><img alt="A bright clinic waiting area" height="800" loading="lazy" src="img/recep.webp" width="1200"/><figcaption>The waiting room</figcaption></button></figure>
+<figure data-c="clinic"><button aria-label="Open photo: the treatment room" data-full="img/hero.webp"><img alt="A modern clinic treatment room" height="675" loading="lazy" src="img/hero-800.webp" width="1200"/><figcaption>The treatment room</figcaption></button></figure>
+<figure data-c="patients"><button aria-label="Open photo: a fresh smile" data-full="img/smile-l.webp"><img alt="A patient smiling after a visit" height="1124" loading="lazy" src="img/smile.webp" width="900"/><figcaption>A patient at ease</figcaption></button></figure>
+<figure data-c="patients"><button aria-label="Open photo: happy patient" data-full="img/smile2-l.webp"><img alt="A patient at ease smiling outdoors" height="1124" loading="lazy" src="img/smile2.webp" width="900"/><figcaption>After a check-up</figcaption></button></figure>
+</div>
+</div></section>
+<section class="alt" id="about"><div class="wrap about">
+<img alt="A patient smiling" class="rv" height="1124" loading="lazy" src="img/smile.webp" width="900"/>
+<div class="rv"><p class="kicker">About the clinic</p><h2>Clear care, in plain words.</h2>
+<p>The idea is simple: services and prices in the open, and booking without phone calls.</p>
+<p>Every visit starts with what you feel and what you need, then a clear plan with a clear price.</p>
+<a class="btn" href="#enquire" style="margin-top:8px">Say hello</a></div>
+</div></section>
+<section id="packages"><div class="wrap center">
+<p class="kicker">Services</p><h2>Clear services, clear prices.</h2>
+<p class="lead">Pick what you need. Every plan is agreed before any work.</p>
+<div class="pk">
+<div class="card rv"><h3>Consultation</h3><div class="pr">Priced at the visit</div><ul><li>twenty minutes with the doctor</li><li>booked ahead</li><li>advice for home care</li></ul><a class="btn ghost" href="#enquire">Enquire</a></div>
+<div class="card hl rv"><h3>Lab tests</h3><div class="pr">Quoted when you book</div><ul><li>blood work and results</li><li>same day or next</li><li>results explained</li></ul><a class="btn" href="#enquire">Enquire</a></div>
+<div class="card rv"><h3>Annual check-up</h3><div class="pr">Agreed before you start</div><ul><li>full check and a clear plan</li><li>booked ahead</li><li>clear quote first</li></ul><a class="btn ghost" href="#enquire">Enquire</a></div>
+</div>
+<p class="note"></p>
+</div></section>
+<section class="alt"><div class="wrap center">
+<p class="kicker">How it works</p><h2>Three easy steps.</h2>
+<div class="steps">
+<div class="step rv"><b>1</b><h3>Book a checkup</h3><p>Pick a time that suits you, in one minute.</p></div>
+<div class="step rv"><b>2</b><h3>Get a clear plan</h3><p>What needs doing and what it costs. No surprises.</p></div>
+<div class="step rv"><b>3</b><h3>Stay well</h3><p>With reminders so you never miss a checkup.</p></div>
+</div>
+</div></section>
+<style id="solastyle">
+@font-face{font-family:"SolaDisplay";src:url(/fonts/sora.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"SolaArabic";src:url(/fonts/almarai-400-ar.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"SolaArabic";src:url(/fonts/almarai-700-ar.woff2) format("woff2");font-weight:700;font-display:swap}
+#sola{background:#FBF6EF;color:#23272A;--sl:#E4D8C9}
+#sola .wrap{padding-block:2.2rem}
+#sola .kicker,#sola .kick{color:#C1654A;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+#sola h2{font-family:"SolaDisplay","Manrope",system-ui,sans-serif;font-weight:800;color:#23272A;letter-spacing:-.01em}
+#sola .lead{color:#23272A;opacity:.85}
+#sola .card{background:transparent;border:1px solid #E4D8C9;box-shadow:none}
+#sola .card h3{font-family:"SolaDisplay","Manrope",system-ui,sans-serif;font-weight:700;color:#23272A}
+#sola .card p{color:#23272A;opacity:.85}
+#sola .btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;box-sizing:border-box;background:#C1654A;color:#fff;border-radius:999px;border:1.5px solid transparent;font-family:"Inter",system-ui,sans-serif;font-size:16px;font-weight:600;line-height:1;box-shadow:none!important}
+#sola .btn:hover{filter:none;opacity:.94}
+[lang="ar"] #sola h2,[lang="ar"] #sola .card h3{font-family:"SolaArabic",system-ui,sans-serif;font-weight:700}
+[lang="ar"] #sola .kicker,[lang="ar"] #sola .kick{letter-spacing:0}
+</style>
+<section class="alt" id="sola"><div class="wrap"><p class="kicker">Booking</p><h2>Every appointment here is booked through <span class="sola-word-lock"><svg aria-label="Sola" class="sola-inline-logo" focusable="false" height="64" role="img" style="height:1.02em;width:auto;max-width:none;display:inline-block;vertical-align:-.2em;overflow:visible;flex-shrink:0" viewBox="0 0 172.7 64" width="172.7" xmlns="http://www.w3.org/2000/svg"><title>Sola</title><g transform="translate(40,6) scale(1.62)"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><line x1="26.20" x2="30.20" y1="16.00" y2="16.00"></line><line x1="24.83" x2="28.30" y1="21.10" y2="23.10"></line><line x1="21.10" x2="23.10" y1="24.83" y2="28.30"></line><line x1="16.00" x2="16.00" y1="26.20" y2="30.20"></line><line x1="10.90" x2="8.90" y1="24.83" y2="28.30"></line><line x1="7.17" x2="3.70" y1="21.10" y2="23.10"></line><line x1="5.80" x2="1.80" y1="16.00" y2="16.00"></line><line x1="7.17" x2="3.70" y1="10.90" y2="8.90"></line><line x1="10.90" x2="8.90" y1="7.17" y2="3.70"></line><line x1="16.00" x2="16.00" y1="5.80" y2="1.80"></line><line x1="21.10" x2="23.10" y1="7.17" y2="3.70"></line><line x1="24.83" x2="28.30" y1="10.90" y2="8.90"></line></g><circle cx="16" cy="16" fill="currentColor" r="6.8"></circle></g><path d="M18.704 49.12Q12.992 49.12 9.100000000000001 47.328Q5.208 45.536 3.22 42.428Q1.232 39.32 1.232 35.288H11.312Q11.312 36.744 12.123999999999999 37.948Q12.936 39.152 14.56 39.824Q16.184 40.496 18.704 40.496Q20.888 40.496 22.428 39.936Q23.968 39.376 24.78 38.367999999999995Q25.592000000000002 37.36 25.592000000000002 35.96Q25.592000000000002 34.168 24.080000000000002 33.188Q22.568 32.208 18.984 31.928L16.352 31.704Q10.024000000000001 31.144 6.272 27.728Q2.52 24.312 2.52 18.656Q2.52 14.624000000000002 4.396 11.768Q6.272 8.911999999999999 9.688 7.399999999999999Q13.104000000000001 5.887999999999998 17.752 5.887999999999998Q22.792 5.887999999999998 26.292 7.567999999999998Q29.792 9.247999999999998 31.64 12.299999999999997Q33.488 15.351999999999997 33.488 19.384H23.408Q23.408 18.04 22.736 16.919999999999998Q22.064 15.799999999999997 20.804000000000002 15.155999999999999Q19.544 14.512 17.752 14.512Q16.072 14.512 14.924 15.044Q13.776 15.576 13.187999999999999 16.528Q12.6 17.48 12.6 18.656Q12.6 20.224 13.664 21.344Q14.728 22.464 17.36 22.688L19.992 22.912Q24.584 23.304 28.112000000000002 24.9Q31.64 26.496 33.656000000000006 29.24Q35.672000000000004 31.983999999999998 35.672000000000004 35.96Q35.672000000000004 39.936 33.628 42.903999999999996Q31.584 45.872 27.804000000000002 47.495999999999995Q24.024 49.12 18.704 49.12Z" fill="currentColor"></path><path d="M98.144 48.0V7.119999999999997H108.56V48.0ZM107.44 48.0V38.928H124.016V48.0Z" fill="currentColor"></path><path d="M126.92 48.0 140.024 7.119999999999997H156.71200000000002L170.264 48.0H159.512L148.984 14.399999999999999L151.952 15.519999999999996H144.56L147.584 14.399999999999999L137.336 48.0ZM137.616 38.536 140.752 30.024H156.264L159.4 38.536Z" fill="currentColor"></path></svg></span>.</h2><p class="lead">This example takes bookings with <span class="sola-word-lock"><svg aria-label="Sola" class="sola-inline-logo" focusable="false" height="64" role="img" style="height:1.02em;width:auto;max-width:none;display:inline-block;vertical-align:-.2em;overflow:visible;flex-shrink:0" viewBox="0 0 172.7 64" width="172.7" xmlns="http://www.w3.org/2000/svg"><title>Sola</title><g transform="translate(40,6) scale(1.62)"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><line x1="26.20" x2="30.20" y1="16.00" y2="16.00"></line><line x1="24.83" x2="28.30" y1="21.10" y2="23.10"></line><line x1="21.10" x2="23.10" y1="24.83" y2="28.30"></line><line x1="16.00" x2="16.00" y1="26.20" y2="30.20"></line><line x1="10.90" x2="8.90" y1="24.83" y2="28.30"></line><line x1="7.17" x2="3.70" y1="21.10" y2="23.10"></line><line x1="5.80" x2="1.80" y1="16.00" y2="16.00"></line><line x1="7.17" x2="3.70" y1="10.90" y2="8.90"></line><line x1="10.90" x2="8.90" y1="7.17" y2="3.70"></line><line x1="16.00" x2="16.00" y1="5.80" y2="1.80"></line><line x1="21.10" x2="23.10" y1="7.17" y2="3.70"></line><line x1="24.83" x2="28.30" y1="10.90" y2="8.90"></line></g><circle cx="16" cy="16" fill="currentColor" r="6.8"></circle></g><path d="M18.704 49.12Q12.992 49.12 9.100000000000001 47.328Q5.208 45.536 3.22 42.428Q1.232 39.32 1.232 35.288H11.312Q11.312 36.744 12.123999999999999 37.948Q12.936 39.152 14.56 39.824Q16.184 40.496 18.704 40.496Q20.888 40.496 22.428 39.936Q23.968 39.376 24.78 38.367999999999995Q25.592000000000002 37.36 25.592000000000002 35.96Q25.592000000000002 34.168 24.080000000000002 33.188Q22.568 32.208 18.984 31.928L16.352 31.704Q10.024000000000001 31.144 6.272 27.728Q2.52 24.312 2.52 18.656Q2.52 14.624000000000002 4.396 11.768Q6.272 8.911999999999999 9.688 7.399999999999999Q13.104000000000001 5.887999999999998 17.752 5.887999999999998Q22.792 5.887999999999998 26.292 7.567999999999998Q29.792 9.247999999999998 31.64 12.299999999999997Q33.488 15.351999999999997 33.488 19.384H23.408Q23.408 18.04 22.736 16.919999999999998Q22.064 15.799999999999997 20.804000000000002 15.155999999999999Q19.544 14.512 17.752 14.512Q16.072 14.512 14.924 15.044Q13.776 15.576 13.187999999999999 16.528Q12.6 17.48 12.6 18.656Q12.6 20.224 13.664 21.344Q14.728 22.464 17.36 22.688L19.992 22.912Q24.584 23.304 28.112000000000002 24.9Q31.64 26.496 33.656000000000006 29.24Q35.672000000000004 31.983999999999998 35.672000000000004 35.96Q35.672000000000004 39.936 33.628 42.903999999999996Q31.584 45.872 27.804000000000002 47.495999999999995Q24.024 49.12 18.704 49.12Z" fill="currentColor"></path><path d="M98.144 48.0V7.119999999999997H108.56V48.0ZM107.44 48.0V38.928H124.016V48.0Z" fill="currentColor"></path><path d="M126.92 48.0 140.024 7.119999999999997H156.71200000000002L170.264 48.0H159.512L148.984 14.399999999999999L151.952 15.519999999999996H144.56L147.584 14.399999999999999L137.336 48.0ZM137.616 38.536 140.752 30.024H156.264L159.4 38.536Z" fill="currentColor"></path></svg></span>, the booking system we build into the sites we make. Your diary, your staff and your clients in one place, on your phone.</p><div class="card" style="margin-top:16px"><div style="padding:12px 0;"><h3 style="margin:0 0 4px;font-size:17px">Online booking</h3><p style="margin:0;font-size:15px;line-height:1.5">Clients book from your page, day or night, and every booking lands in one diary.</p></div><div style="padding:12px 0;border-top:1px solid var(--sl)"><h3 style="margin:0 0 4px;font-size:17px">Owner app</h3><p style="margin:0;font-size:15px;line-height:1.5">Add a booking from the chair, block an hour, or move an appointment.</p></div><div style="padding:12px 0;border-top:1px solid var(--sl)"><h3 style="margin:0 0 4px;font-size:17px">Staff and services</h3><p style="margin:0;font-size:15px;line-height:1.5">Shifts, add-ons and client records stay together.</p></div></div><p style="margin-top:18px"><a class="btn" href="/sola/">See <span class="sola-word-lock"><svg aria-label="Sola" class="sola-inline-logo" focusable="false" height="64" role="img" style="height:1.02em;width:auto;max-width:none;display:inline-block;vertical-align:-.2em;overflow:visible;flex-shrink:0" viewBox="0 0 172.7 64" width="172.7" xmlns="http://www.w3.org/2000/svg"><title>Sola</title><g transform="translate(40,6) scale(1.62)"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1"><line x1="26.20" x2="30.20" y1="16.00" y2="16.00"></line><line x1="24.83" x2="28.30" y1="21.10" y2="23.10"></line><line x1="21.10" x2="23.10" y1="24.83" y2="28.30"></line><line x1="16.00" x2="16.00" y1="26.20" y2="30.20"></line><line x1="10.90" x2="8.90" y1="24.83" y2="28.30"></line><line x1="7.17" x2="3.70" y1="21.10" y2="23.10"></line><line x1="5.80" x2="1.80" y1="16.00" y2="16.00"></line><line x1="7.17" x2="3.70" y1="10.90" y2="8.90"></line><line x1="10.90" x2="8.90" y1="7.17" y2="3.70"></line><line x1="16.00" x2="16.00" y1="5.80" y2="1.80"></line><line x1="21.10" x2="23.10" y1="7.17" y2="3.70"></line><line x1="24.83" x2="28.30" y1="10.90" y2="8.90"></line></g><circle cx="16" cy="16" fill="currentColor" r="6.8"></circle></g><path d="M18.704 49.12Q12.992 49.12 9.100000000000001 47.328Q5.208 45.536 3.22 42.428Q1.232 39.32 1.232 35.288H11.312Q11.312 36.744 12.123999999999999 37.948Q12.936 39.152 14.56 39.824Q16.184 40.496 18.704 40.496Q20.888 40.496 22.428 39.936Q23.968 39.376 24.78 38.367999999999995Q25.592000000000002 37.36 25.592000000000002 35.96Q25.592000000000002 34.168 24.080000000000002 33.188Q22.568 32.208 18.984 31.928L16.352 31.704Q10.024000000000001 31.144 6.272 27.728Q2.52 24.312 2.52 18.656Q2.52 14.624000000000002 4.396 11.768Q6.272 8.911999999999999 9.688 7.399999999999999Q13.104000000000001 5.887999999999998 17.752 5.887999999999998Q22.792 5.887999999999998 26.292 7.567999999999998Q29.792 9.247999999999998 31.64 12.299999999999997Q33.488 15.351999999999997 33.488 19.384H23.408Q23.408 18.04 22.736 16.919999999999998Q22.064 15.799999999999997 20.804000000000002 15.155999999999999Q19.544 14.512 17.752 14.512Q16.072 14.512 14.924 15.044Q13.776 15.576 13.187999999999999 16.528Q12.6 17.48 12.6 18.656Q12.6 20.224 13.664 21.344Q14.728 22.464 17.36 22.688L19.992 22.912Q24.584 23.304 28.112000000000002 24.9Q31.64 26.496 33.656000000000006 29.24Q35.672000000000004 31.983999999999998 35.672000000000004 35.96Q35.672000000000004 39.936 33.628 42.903999999999996Q31.584 45.872 27.804000000000002 47.495999999999995Q24.024 49.12 18.704 49.12Z" fill="currentColor"></path><path d="M98.144 48.0V7.119999999999997H108.56V48.0ZM107.44 48.0V38.928H124.016V48.0Z" fill="currentColor"></path><path d="M126.92 48.0 140.024 7.119999999999997H156.71200000000002L170.264 48.0H159.512L148.984 14.399999999999999L151.952 15.519999999999996H144.56L147.584 14.399999999999999L137.336 48.0ZM137.616 38.536 140.752 30.024H156.264L159.4 38.536Z" fill="currentColor"></path></svg></span></a></p></div></section>
+<section id="faq"><div class="wrap center">
+<p class="kicker">Questions</p><h2>Good to know.</h2>
+<details><summary>Does booking need a phone call?</summary><p>No. Pick a treatment and a time in the form, and the clinic confirms by message.</p></details><details><summary>Do you see nervous patients?</summary><p>Yes, every day. Say so in the message box and the visit goes at your pace.</p></details><details><summary>Do you see children?</summary><p>A real clinic page would answer that here. This page shows how the answer would look.</p></details></div></section>
+<section class="alt" id="enquire"><div class="wrap center">
+<p class="kicker">Book</p><h2>Book a visit.</h2>
+<p class="lead">Tell us what you need and when.</p>
+<form id="ef" novalidate="">
+<div class="row2"><label>Your name<input autocomplete="name" id="n" required=""/></label><label>Email<input autocomplete="email" id="e" required="" type="email"/></label></div>
+<div class="row2"><label>Date<input id="d" type="date"/></label><label>What do you need?<select id="t"><option>Consultation</option><option>Lab tests</option><option>Check-up</option><option>Something else</option></select></label></div>
+<label>Message<textarea id="m"></textarea></label>
+<button class="btn" type="submit">Send my booking</button>
+</form>
+</div></section>
+</main>
+<footer>
+<a class="brand" href="#top">Nile <i>Care</i> Clinic</a>
+<p><a href="/dental/">Back to Soluté</a></p>
+</footer>
+<div aria-label="Photo viewer" aria-modal="true" class="lb" id="lb" role="dialog"><button aria-label="Close" class="x" id="lx">×</button><button aria-label="Previous photo" class="pv" id="lp">‹</button><img alt="" id="li"/><button aria-label="Next photo" class="nx" id="ln">›</button><p id="lc"></p></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var bs=[].slice.call(document.querySelectorAll('.tabs button'));
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});var f=b.dataset.f;[].forEach.call(document.querySelectorAll('#grid figure'),function(g){g.classList.toggle('hide',f!='all'&&g.dataset.c!=f)})})});
+var lb=$('lb'),li=$('li'),cur=0,last=null;
+function vis(){return [].slice.call(document.querySelectorAll('#grid figure:not(.hide) button'))}
+function show(i){var v=vis();cur=(i+v.length)%v.length;var b=v[cur];li.src=b.dataset.full;li.alt=b.querySelector('img').alt;$('lc').textContent=(cur+1)+' / '+v.length+'  ·  '+b.querySelector('figcaption').textContent}
+function open(b){last=b;lb.classList.add('on');document.body.style.overflow='hidden';show(vis().indexOf(b));$('lx').focus()}
+function close(){lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+[].forEach.call(document.querySelectorAll('#grid button'),function(b){b.addEventListener('click',function(){open(b)})});
+$('lx').onclick=close;$('lp').onclick=function(){show(cur-1)};$('ln').onclick=function(){show(cur+1)};
+lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key=='Escape')close();if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1);if(e.key=='Tab'){var f=[$('lx'),$('lp'),$('ln')],i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+3)%3].focus()}});
+var d=$('d');d.min=new Date().toISOString().slice(0,10);
+document.getElementById('ef').addEventListener('submit',function(e){e.preventDefault();var v=function(i){var x=document.getElementById(i);return x?x.value.trim():''};var b=document.title.split('|')[0].trim();var L=['Hi Soluté, I saw the '+b+' page and I want a site like it for my business.'];if(v('n'))L.push('Name: '+v('n'));if(v('t'))L.push('Need: '+v('t'));if(v('d'))L.push('Date: '+v('d'));if(v('e'))L.push('Email: '+v('e'));if(v('m'))L.push('Message: '+v('m'));window.open('https://wa.me/201203455111?text='+encodeURIComponent(L.join('\n')),'_blank')});
+var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(function(x){x.classList.add('in')})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(x){io.observe(x)})}
+})();
+</script>
+<div class="sbf"><a href="/work/">An example by Soluté · see all the sites</a></div><script data-cf-beacon='{"token": "393c28d81e4f40c59c2042e40fd083a1"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><script id="langsw-js">
+(function(){var d=document.querySelector('.lsw');if(!d)return;
+d.addEventListener('click',function(e){var a=e.target.closest('.lsw-m a');if(a&&a.getAttribute('href')){var c=a.getAttribute('data-l');if(c)document.cookie='zs-lang='+c+'; Path=/; Max-Age=31536000; SameSite=Lax';if(location.hash&&a.getAttribute('href').indexOf('#')<0){a.setAttribute('href',a.getAttribute('href')+location.hash);}}});
+document.addEventListener('click',function(e){if(!d.contains(e.target))d.removeAttribute('open');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.hasAttribute('open')){d.removeAttribute('open');d.querySelector('summary').focus();}});})();
+</script></body>
+</html>
+<!--snap-->

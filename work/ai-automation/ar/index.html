@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ريلاي ووركس | مثال على موقع استوديو أتمتة بالذكاء الاصطناعي من سولوتيه</title>
+<meta name="description" content="مثال على موقع استوديو أتمتة بالذكاء الاصطناعي من سولوتيه. ما الذي يُؤتمت، وكيف يبدأ المشروع، وماذا تتسلم، بكلمات بسيطة. يُتفق على النطاق والسعر كتابة قبل بدء العمل.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://solute.nilesupplies.com/work/ai-automation/ar/">
+<link rel="alternate" hreflang="en" href="https://solute.nilesupplies.com/work/ai-automation/">
+<link rel="alternate" hreflang="ar" href="https://solute.nilesupplies.com/work/ai-automation/ar/">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" href="/favicon-32.png">
+<link rel="preload" as="image" href="/work/ai-automation/img/hero-800.webp" imagesrcset="/work/ai-automation/img/hero-800.webp 800w, /work/ai-automation/img/hero.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(/fonts/spacegrotesk.woff2);font-weight:400 700;font-display:swap}
+@font-face{font-family:"Inter";src:url(/fonts/inter.woff2);font-weight:400 700;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/fonts/a4.woff2);font-weight:400;font-display:swap}@font-face{font-family:"IBM Plex Sans Arabic";src:url(/fonts/a7.woff2);font-weight:700;font-display:swap}
+:root{--bg:#0B0F14;--bg2:#111820;--card:#151D27;--ink:#E8EEF4;--mute:#9AA8B6;--acc:#3DDC97;--accd:#27B97B;--line:#223040;--btxt:#06210F;--r:10px;--pill:10px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}a{color:inherit}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic","Space Grotesk",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.005em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 6vw}
+.skip{position:absolute;top:-60px;left:10px;background:#fff;color:#000;padding:8px 12px;z-index:200}.skip:focus{top:10px}
+.pageline{background:var(--ink);color:var(--bg);text-align:center;font-size:13px;font-weight:700;padding:8px 5vw}
+header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{max-width:1120px;margin:0 auto;padding:0 6vw;height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:"IBM Plex Sans Arabic","Space Grotesk",serif;font-weight:700;font-size:22px;text-decoration:none;white-space:nowrap}
+.sback{font-size:13px;font-weight:700;text-decoration:none;color:var(--mute)}
+nav{display:none;gap:28px;font-weight:600;font-size:15px}nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--pill);font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--acc);background:var(--acc);color:var(--btxt);cursor:pointer}
+.btn:hover{background:var(--accd);border-color:var(--accd)}.btn.ghost{background:transparent;color:inherit;border-color:currentColor}.btn.ghost:hover{background:rgba(127,127,127,.18)}.btn.sm{min-height:42px;padding:0 20px;font-size:15px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{display:grid;gap:0}.hero img{width:100%;height:46svh;object-fit:cover}.hero .in{padding:40px 6vw 56px;background:var(--bg)}.hero p.s{color:var(--mute)}@media(min-width:800px){.hero{grid-template-columns:1.05fr 1fr;min-height:82svh}.hero img{height:100%;order:2}.hero .in{display:flex;flex-direction:column;justify-content:center;padding:60px 6vw}}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.hero h1{font-size:clamp(40px,7.4vw,76px);margin-bottom:16px}.hero p.s{font-size:clamp(17px,2.3vw,20px);max-width:540px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:80px 0}.center{text-align:center}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--accd);margin-bottom:12px}
+h2{font-size:clamp(30px,4.8vw,50px);margin-bottom:16px}.lead{max-width:600px;margin:0 auto;color:var(--mute);font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:32px}
+.grid figure{position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/5;background:var(--card)}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid figcaption{position:absolute;inset-inline:0;bottom:0;padding:28px 12px 8px;background:linear-gradient(transparent,rgba(8,10,12,.78));color:#fff;font-size:14px;font-weight:600;text-align:start}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.about{display:grid;gap:28px;align-items:center}.about img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;max-height:560px}.about p{color:var(--mute);margin-bottom:12px}
+.pk,.steps{display:grid;gap:16px;margin-top:40px;text-align:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;display:flex;flex-direction:column;gap:4px}
+.card h3{font-size:26px}.card .pr{font-weight:700;color:var(--accd);margin:4px 0}
+.card ul{list-style:none;padding:0;margin:8px 0 20px;color:var(--mute);flex:1}.card li{padding:8px 0;border-bottom:1px dashed var(--line)}.card li:last-child{border:0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 20px}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--btxt);margin-bottom:12px;font-family:"IBM Plex Sans Arabic","Space Grotesk",serif;font-size:20px}
+.step h3{font-size:22px;margin-bottom:4px}.step p{color:var(--mute);font-size:16px}
+details{max-width:720px;margin:0 auto;border-bottom:1px solid var(--line);text-align:start}details:first-of-type{margin-top:36px;border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:700;padding:16px 40px 16px 0;position:relative;min-height:56px;font-size:18px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--accd)}
+details[open] summary::after{content:"\2212"}details p{color:var(--mute);padding:0 0 16px}
+form{max-width:560px;margin:32px auto 0;display:grid;gap:12px;text-align:start}.row2{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-size:17px;min-height:52px;padding:12px 16px;border-radius:var(--r);border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}textarea{min-height:100px;resize:vertical}
+.ok{display:none;text-align:center;background:var(--card);border:1px solid var(--acc);border-radius:var(--r);padding:20px;font-weight:600}.ok.on{display:block}
+footer{background:var(--bg2);color:var(--mute);text-align:center;padding:40px 6vw;font-size:15px}footer .brand{color:var(--ink);display:inline-block;margin-bottom:8px}footer p{max-width:560px;margin:4px auto}footer a{color:var(--accd)}
+@media(min-width:700px){nav{display:flex}.grid{grid-template-columns:repeat(3,1fr);gap:12px}.about{grid-template-columns:1fr 1fr;gap:52px}.pk,.steps{grid-template-columns:repeat(3,1fr)}.row2{grid-template-columns:1fr 1fr}}
+@media(max-width:699px){.about{text-align:center}.hd .btn{min-height:40px;padding:0 12px;font-size:14px}.brand{font-size:18px}.sback{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://solute.nilesupplies.com/work/ai-automation/ar/", "url": "https://solute.nilesupplies.com/work/ai-automation/ar/", "name": "ريلاي ووركس | مثال على موقع استوديو أتمتة بالذكاء الاصطناعي من سولوتيه", "description": "مثال على موقع استوديو أتمتة بالذكاء الاصطناعي من سولوتيه. ما الذي يُؤتمت، وكيف يبدأ المشروع، وماذا تتسلم، بكلمات بسيطة. يُتفق على النطاق والسعر كتابة قبل بدء العمل.", "inLanguage": "ar", "isPartOf": {"@id": "https://solute.nilesupplies.com/#website"}, "publisher": {"@id": "https://solute.nilesupplies.com/#solute"}}]}</script>
+<style id="ux">.sback{min-height:44px;padding-inline:12px}.sbf a{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px}.brand{min-height:44px;display:inline-flex;align-items:center}footer a,footer .brand{display:inline-flex;align-items:center;min-height:44px}footer p a{padding-inline:4px}footer p{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}</style><link rel="stylesheet" href="/btn3d.css?v=15"><script async src="https://www.googletagmanager.com/gtag/js?id=G-5Z4Q3557PY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-5Z4Q3557PY");</script><style id="langsw-css">
+.lsw{position:relative;display:inline-block;font-size:14px;line-height:1;vertical-align:middle}
+.shd .lsw{order:4}
+.lsw>summary{list-style:none;display:inline-flex;align-items:center;gap:6px;border:1.5px solid currentColor;border-radius:99px;padding:6px 10px;font-weight:600;cursor:pointer;opacity:.92}
+.lsw>summary::-webkit-details-marker{display:none}
+.lsw>summary{position:relative;min-height:0;margin:0;background:transparent;box-shadow:none;width:auto}
+.lsw>summary::before,.lsw>summary::after{content:none!important;display:none!important}
+.lsw,.lsw:first-of-type{border:0;padding:0;background:transparent;box-shadow:none;min-height:0;max-width:none;margin-block:0;text-align:start}
+.hd,.hi{min-height:64px;height:auto;padding-block:8px}
+.hd .brand,.hi .brand{flex-shrink:1;min-width:0}
+@media(max-width:480px){.hd,.hi{gap:6px 8px}.hd .brand,.hi .brand{font-size:clamp(16px,4.4vw,20px)}.hd .lsw,.hi .lsw{margin-inline-start:auto;flex-shrink:0}}
+.lsw>summary:hover{opacity:1}
+.lsw>summary:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.lsw svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block}
+.lsw .lsw-ch{width:11px;height:11px;opacity:.75;transition:transform .15s}
+.lsw[open] .lsw-ch{transform:rotate(180deg)}
+.lsw-c{font-size:12.5px;letter-spacing:.06em;font-weight:700}
+.lsw-m{position:absolute;inset-inline-start:auto;inset-inline-end:0;top:calc(100% + 8px);min-width:200px;background:#fff;color:#231B16;border:1px solid #d9c9a8;border-radius:14px;box-shadow:0 12px 28px rgba(35,27,22,.2);padding:6px;margin:0;list-style:none;z-index:90}
+.lsw-m a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 11px;border-radius:9px;text-decoration:none;color:#231B16;font-weight:600;font-size:13.5px;white-space:nowrap}
+.lsw-m a:hover,.lsw-m a:focus-visible{background:#F3EBDD}
+.lsw-m a:focus-visible{outline:2px solid #231B16;outline-offset:-2px}
+.lsw-m a[aria-current="true"]{background:#F3EBDD}
+.lsw-m a[aria-current="true"] .ln::after{content:" ✓";font-size:11px}
+.lsw-m .lc{font-size:11px;letter-spacing:.12em;color:#5f5045;font-weight:700}
+.shn a.shn-start{font-weight:800}
+.hd,.hi{flex-wrap:wrap}
+.hd .lsw,.hi .lsw{margin-inline-start:auto}
+.hd .lsw>summary,.hi .lsw>summary{padding:4px 8px;gap:5px;font-size:12px}
+.hd .lsw .lsw-ch,.hi .lsw .lsw-ch{display:none}
+@media(max-width:480px){.lsw>summary{padding:5px 9px;gap:5px}.lsw-m{min-width:186px}}
+</style></head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header><div class="hd"><a class="sback" href="/ar/work/">Soluté</a><a class="brand" href="#top">ريلاي ووركس</a><nav aria-label="الأقسام"><a href="#gallery">خلف الكواليس</a><a href="#about">نبذة</a><a href="#packages">الخدمات</a></nav><details class="lsw"><summary aria-label="اللغة: العربية. تغيير اللغة"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg><span class="lsw-c">AR</span><svg class="lsw-ch" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></summary><ul class="lsw-m"><li><a href="/work/ai-automation/" lang="en" hreflang="en" data-l="en"><span class="ln">ENGLISH</span><span class="lc">EN</span></a></li><li><a href="/work/ai-automation/ar/" lang="ar" hreflang="ar" data-l="ar" aria-current="true"><span class="ln">العربية</span><span class="lc">AR</span></a></li></ul></details><a class="btn sm" href="#enquire">احجز مكالمة</a></div></header>
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+<img src="/work/ai-automation/img/hero-800.webp" srcset="/work/ai-automation/img/hero-800.webp 800w, /work/ai-automation/img/hero.webp 1600w" sizes="100vw" alt="لابتوب يعرض واجهة بيانات" width="1600" height="900" fetchpriority="high">
+<div class="in"><p class="eyebrow">عمل مكرر أقل، وإنجاز أكثر</p><h1>أتمتة للعمل الذي تكرره كل يوم.</h1><p class="s">ما الذي يُؤتمت، وكيف يبدأ المشروع، وماذا تتسلم، بكلمات بسيطة. احجز مكالمة في دقيقة.</p><div class="cta"><a class="btn" href="#enquire">احجز مكالمة</a><a class="btn ghost" href="#gallery">شاهد الشاشات</a></div></div>
+</section>
+<section id="gallery"><div class="wrap center"><p class="kicker">عمل مكرر أقل، وإنجاز أكثر</p><h2>خلف الكواليس</h2><p class="lead">نوع الشاشات التي يجب أن تعرضها صفحة الأتمتة.</p><div class="grid"><figure><img src="/work/ai-automation/img/g1.webp" alt="لابتوب يعرض واجهة بيانات" width="900" height="1125" loading="lazy"><figcaption>لوحة متابعة مباشرة</figcaption></figure><figure><img src="/work/ai-automation/img/g2.webp" alt="تابلت يعرض لوحة متابعة" width="900" height="1125" loading="lazy"><figcaption>سير عمل</figcaption></figure><figure><img src="/work/ai-automation/img/g3.webp" alt="لابتوب على مكتب يعرض كودا" width="900" height="1125" loading="lazy"><figcaption>مكتب هادئ</figcaption></figure><figure><img src="/work/ai-automation/img/g4.webp" alt="مكان عمل بعدة شاشات" width="900" height="1125" loading="lazy"><figcaption>كود على الشاشة</figcaption></figure><figure><img src="/work/ai-automation/img/g5.webp" alt="تابلت عليه رسم بياني وملاحظات" width="900" height="1125" loading="lazy"><figcaption>تخطيط المسار</figcaption></figure><figure><img src="/work/ai-automation/img/g6.webp" alt="شخص يراجع رسما بيانيا على لابتوب" width="900" height="1125" loading="lazy"><figcaption>مراجعة البيانات</figcaption></figure></div></div></section>
+<section class="alt" id="about"><div class="wrap about"><img src="/work/ai-automation/img/g4.webp" alt="مكان عمل بعدة شاشات" width="900" height="1125" loading="lazy"><div><p class="kicker">ريلاي ووركس</p><h2>إجابات واضحة قبل أي بناء.</h2><p>تشرح الصفحة ما يمكن أتمتته وكيف يبدأ المشروع، فيعرف الزائر خطوته التالية.</p><a class="btn" href="#enquire" style="margin-top:8px">احجز مكالمة</a></div></div></section>
+<section id="packages"><div class="wrap center"><p class="kicker">عمل مكرر أقل، وإنجاز أكثر</p><h2>اختر نقطة البداية.</h2><p class="lead">يُتفق على النطاق والسعر كتابة قبل بدء العمل.</p><div class="pk"><div class="card"><h3>مكالمة اكتشاف</h3><div class="pr">تُشرح عند الحجز</div><ul><li>طريقتك الحالية</li><li>ما يمكن أتمتته</li><li>خطة مكتوبة قصيرة</li></ul><a class="btn ghost" href="#enquire">احجز مكالمة</a></div><div class="card"><h3>سير عمل واحد</h3><div class="pr">يُحدد بعد المكالمة</div><ul><li>رسم المهمة</li><li>بناء يعمل</li><li>دليل تسليم</li></ul><a class="btn" href="#enquire">احجز مكالمة</a></div><div class="card"><h3>دعم مستمر</h3><div class="pr">يُتفق كتابة أولا</div><ul><li>متابعة</li><li>تعديلات مع نموك</li><li>جهة اتصال واحدة</li></ul><a class="btn ghost" href="#enquire">احجز مكالمة</a></div></div></div></section>
+<section class="alt"><div class="wrap center"><p class="kicker">كيف يتم الأمر</p><h2>كيف يتم الأمر</h2><div class="steps"><div class="step"><b>1</b><h3>احجز مكالمة</h3><p>أخبرنا بالمهمة التي تأخذ أطول وقت.</p></div><div class="step"><b>2</b><h3>احصل على خطة مكتوبة</h3><p>ما سيُؤتمت والسعر.</p></div><div class="step"><b>3</b><h3>شاهده يعمل</h3><p>نبنيه ونختبره ونسلمه لك.</p></div></div></div></section>
+
+<section class="alt" id="enquire"><div class="wrap center"><p class="kicker">احجز مكالمة</p><h2>احجز مكالمة</h2><p class="lead">أخبرنا بالمهمة ومتى يناسبك.</p>
+<form id="ef" novalidate><div class="row2"><label>اسمك<input id="n" autocomplete="name"></label><label>البريد الإلكتروني<input id="e" type="email" autocomplete="email"></label></div><div class="row2"><label>التاريخ<input id="d" type="date"></label><label>ما الذي تحتاجه؟<select id="t"><option>مكالمة اكتشاف</option><option>سير عمل واحد</option><option>دعم</option><option>شيء آخر</option></select></label></div><label>رسالة<textarea id="m"></textarea></label><button class="btn" type="submit">أرسل طلبي</button></form></div></section>
+</main>
+<footer><a class="brand" href="#top">ريلاي ووركس</a><p><a href="/ar/ai-automation/">العودة إلى سولوتيه</a> · <a href="https://solute.nilesupplies.com/work/ai-automation/">English</a></p></footer>
+<script>document.getElementById('ef').addEventListener('submit',function(e){e.preventDefault();var v=function(i){var x=document.getElementById(i);return x?x.value.trim():''};var b=document.title.split('|')[0].trim();var L=['أهلا سولوتيه، شفت صفحة '+b+' وعايز موقع زيها لنشاطي.'];if(v('n'))L.push('الاسم: '+v('n'));if(v('t'))L.push('الخدمة: '+v('t'));if(v('d'))L.push('اليوم: '+v('d'));if(v('e'))L.push('البريد الإلكتروني: '+v('e'));if(v('m'))L.push('رسالتي: '+v('m'));window.open('https://wa.me/201203455111?text='+encodeURIComponent(L.join('\n')),'_blank')});</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "393c28d81e4f40c59c2042e40fd083a1"}'></script><script id="langsw-js">
+(function(){var d=document.querySelector('.lsw');if(!d)return;
+d.addEventListener('click',function(e){var a=e.target.closest('.lsw-m a');if(a&&a.getAttribute('href')){var c=a.getAttribute('data-l');if(c)document.cookie='zs-lang='+c+'; Path=/; Max-Age=31536000; SameSite=Lax';if(location.hash&&a.getAttribute('href').indexOf('#')<0){a.setAttribute('href',a.getAttribute('href')+location.hash);}}});
+document.addEventListener('click',function(e){if(!d.contains(e.target))d.removeAttribute('open');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.hasAttribute('open')){d.removeAttribute('open');d.querySelector('summary').focus();}});})();
+</script></body></html><!--snap-->

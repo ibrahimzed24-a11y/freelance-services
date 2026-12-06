@@ -4,9 +4,7 @@ var sp=d.createElement('div');sp.id='sp';sp.setAttribute('aria-hidden','true');d
 var hd=d.querySelector('.hd');
 function onS(){var h=de.scrollHeight-innerHeight,y=scrollY;sp.style.transform='scaleX('+(h>0?y/h:0)+')';if(hd)hd.classList.toggle('sc',y>8);if(cta)cta.classList.toggle('on',y>innerHeight*.7)}
 var cta=null,ar=de.lang==='ar';
-if(!d.querySelector('#fields')&&!d.querySelector('[data-cta]')){}
-var tgt=d.querySelector('#fields')||d.querySelector('form')||d.querySelector('a[href*="wa.me"]');
-if(tgt&&!/\/pay\//.test(location.pathname)){cta=d.createElement('a');cta.id='cta';cta.href=tgt.tagName==='A'&&tgt.href.indexOf('wa.me')>-1?tgt.href:'#'+(tgt.id||'fields');cta.textContent=ar?'احصل على فكرتك الأولى المجانية':'Get a free first concept';d.body.appendChild(cta)}
+if(!/\/pay\//.test(location.pathname)){cta=d.createElement('a');cta.id='cta';cta.href='https://wa.me/201203455111?text='+(ar?encodeURIComponent('أريد أن أرى الفكرة الأولى'):'I%20want%20to%20see%20the%20first%20concept');cta.textContent=ar?'أرسل لنا رابطك':'Send us your link';d.body.appendChild(cta);d.body.classList.add('hascta')}
 addEventListener('scroll',onS,{passive:true});onS();
 if(rm)return;
 var els=d.querySelectorAll('main .sec>*,main .band>*,main .grid>*,.who,.pay');els.forEach(function(e,i){e.classList.add('bv');e.style.transitionDelay=(i%4)*70+'ms'});
@@ -28,3 +26,14 @@ var tabs=d.querySelectorAll('.ftab');if(tabs.length&&window.FOLD){var sub=d.getE
 function pick(i,f){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});sub.textContent=FOLD[i][0];ln.href=FOLD[i][1];pn.setAttribute('aria-labelledby','ft'+i);if(f)tabs[i].focus()}
 tabs.forEach(function(t,i){t.addEventListener('click',function(){pick(i)});t.addEventListener('keydown',function(e){var n=tabs.length,rtl=d.dir==='rtl'||d.documentElement.dir==='rtl',k=e.key,x=-1;if(k==='ArrowRight')x=(i+(rtl?-1:1)+n)%n;else if(k==='ArrowLeft')x=(i+(rtl?1:-1)+n)%n;else if(k==='Home')x=0;else if(k==='End')x=n-1;if(x>-1){e.preventDefault();pick(x,1)}})});}
 })();
+/* centre the active nav tab inside the scrollable nav on load (no page scroll) */
+(function(){function go(){document.querySelectorAll('.hd nav, nav.seg').forEach(function(n){var a=n.querySelector('[aria-current]');if(!a||n.scrollWidth<=n.clientWidth+1)return;var r=a.getBoundingClientRect(),q=n.getBoundingClientRect();n.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2)})}
+if(document.readyState==='complete')go();else window.addEventListener('load',go);var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(go,120)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go)})();
+
+/* edge fades on scrollable tab strips: fade only the side that still has hidden content */
+(function(){
+function edges(n){var max=n.scrollWidth-n.clientWidth;if(max<=2){n.style.setProperty('--fl','0px');n.style.setProperty('--fr','0px');return}
+var rtl=getComputedStyle(n).direction==='rtl',p=rtl?max+n.scrollLeft:n.scrollLeft;
+n.style.setProperty('--fl',p>2?'26px':'0px');n.style.setProperty('--fr',p<max-2?'26px':'0px')}
+function init(){var l=document.querySelectorAll('.hd nav,nav.seg,.ftabs');for(var i=0;i<l.length;i++){(function(n){edges(n);n.addEventListener('scroll',function(){edges(n)},{passive:true});window.addEventListener('resize',function(){edges(n)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){edges(n)});setTimeout(function(){edges(n)},400);setTimeout(function(){edges(n)},900)})(l[i])}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
