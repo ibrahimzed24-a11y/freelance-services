@@ -1,0 +1,21 @@
+# Soluté
+
+> Soluté is a web design studio. It builds fast websites for businesses and sets them up for Google, Google Maps and AI answers. It works with businesses worldwide, in English and Arabic. Sola is the online booking included in Soluté packages.
+
+## Packages and prices
+
+- [Prices](https://solute.nilesupplies.com/prices/): Lite $199, Start $290 and Found $490. Paid 50% before work starts and 50% at delivery. Delivery within 3 working days.
+- [Refund and cancellation terms](https://solute.nilesupplies.com/refund-policy/): deposit rules, cancellation in writing, final payment at delivery.
+- [Sola booking](https://solute.nilesupplies.com/sola/): what Sola does today and what each package includes. Automatic WhatsApp reminders are not live yet.
+- [Services](https://solute.nilesupplies.com/services/): websites, SEO and GEO, Google Maps setup, content.
+
+## Arabic
+
+- [الأسعار](https://solute.nilesupplies.com/ar/prices/): لايت 199$، ستارت 290$، فاوند 490$.
+- [شروط الاسترداد والإلغاء](https://solute.nilesupplies.com/ar/refund-policy/)
+- [سولا](https://solute.nilesupplies.com/ar/sola/)
+
+## Optional
+
+- [About](https://solute.nilesupplies.com/about/)
+- [Our work](https://solute.nilesupplies.com/work/)
