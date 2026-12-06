@@ -3,9 +3,9 @@
   var CUR = ['USD', 'EGP', 'SAR', 'AED', 'EUR', 'GBP'];
   var AR = document.documentElement.lang === 'ar';
   var L = AR
-    ? { title: 'الأسعار بعملتك (تقريبية)', pick: 'العملة', note: 'تقريبي. الدفع بالدولار الأمريكي (USD).', upd: 'آخر تحديث للأسعار', tbc: 'غير متاح بعد', pkgs: [['Lite', 'لايت'], ['Start', 'ستارت'], ['Found', 'فاوند']] }
-    : { title: 'Approximate prices in your currency', pick: 'Currency', note: 'Approximate. The payment is in USD.', upd: 'Rates last updated', tbc: 'rate to be confirmed', pkgs: [['Lite', 'Lite'], ['Start', 'Start'], ['Found', 'Found']] };
-  var PRICES = { Lite: 199, Start: 290, Found: 490 };
+    ? { title: 'الأسعار بعملتك (تقريبية)', pick: 'العملة', note: 'تقريبي. الدفع بالدولار الأمريكي (USD).', upd: 'آخر تحديث للأسعار', tbc: 'غير متاح بعد', pkgs: [['Start', 'ستارت'], ['Found', 'فاوند'], ['Global', 'Global']] }
+    : { title: 'Approximate prices in your currency', pick: 'Currency', note: 'Approximate. The payment is in USD.', upd: 'Rates last updated', tbc: 'rate to be confirmed', pkgs: [['Start', 'Start'], ['Found', 'Found'], ['Global', 'Global']] };
+  var PRICES = { Start: 290, Found: 490, Global: 199 };
 
   function regionDefault() {
     var saved = null;

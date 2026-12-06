@@ -4,7 +4,7 @@
 
 ## Packages and prices
 
-- [Prices](https://solute.nilesupplies.com/prices/): Lite $199, Start $290 and Found $490. Paid 50% before work starts and 50% at delivery. Delivery within 3 working days.
+- [Prices](https://solute.nilesupplies.com/prices/): Start $290, Found $490 and Global $199. Paid 50% before work starts and 50% at delivery. Delivery within 3 working days.
 - [Refund and cancellation terms](https://solute.nilesupplies.com/refund-policy/): deposit rules, cancellation in writing, final payment at delivery.
 - [Sola booking](https://solute.nilesupplies.com/sola/): what Sola does today and what each package includes. Automatic WhatsApp reminders are not live yet.
 - [Services](https://solute.nilesupplies.com/services/): websites, SEO and GEO, Google Maps setup, content.
